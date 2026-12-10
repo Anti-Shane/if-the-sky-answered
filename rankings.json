@@ -1,0 +1,6410 @@
+[
+  {
+    "day": "parkes-2025-07-31",
+    "n_tiles": 1024,
+    "n_planted": 36,
+    "search_matches": 25,
+    "background_matches": 0,
+    "search_by_strength": [
+      3,
+      11,
+      11
+    ],
+    "integration_rows": 20,
+    "scan_span_minutes": 33.28333332925104,
+    "channel_hz": 2.0,
+    "max_search_drift_hz_s": 0.024036054084069773,
+    "source_urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_50760_6690867462_3IATLAS_S_0001.0000.fil",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_51102_6690868766_3IATLAS_R_0001.0000.fil",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_51442_6690870063_3IATLAS_S_0001.0000.fil",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_51782_6690871360_3IATLAS_R_0001.0000.fil",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_52123_6690872661_3IATLAS_S_0001.0000.fil",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Jul_31_2025/blc00/guppi_60887_52472_6690873992_3IATLAS_R_0001.0000.fil"
+    ],
+    "gate_checks": [
+      {
+        "threshold": 2,
+        "eligible": 75,
+        "reviewed": 20,
+        "recovered": 11
+      },
+      {
+        "threshold": 3,
+        "eligible": 19,
+        "reviewed": 19,
+        "recovered": 16
+      },
+      {
+        "threshold": 4,
+        "eligible": 12,
+        "reviewed": 12,
+        "recovered": 10
+      }
+    ],
+    "rows": [
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 1,
+        "by_strength": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 7,
+        "by_strength": [
+          0,
+          0,
+          7
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 16,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 16,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          2,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 25,
+        "by_strength": [
+          3,
+          11,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          8,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          3,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          3,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 6,
+        "by_strength": [
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 18,
+        "by_strength": [
+          2,
+          5,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 7,
+        "by_strength": [
+          0,
+          0,
+          7
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 17,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 17,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 20,
+        "by_strength": [
+          2,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          2,
+          8,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          3,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          2,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          8,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          2,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          2,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 6,
+        "by_strength": [
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          2,
+          7
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 19,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 19,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 1,
+        "by_strength": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 12,
+        "by_strength": [
+          0,
+          1,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 1,
+        "by_strength": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 6,
+        "by_strength": [
+          0,
+          0,
+          6
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 12,
+        "by_strength": [
+          0,
+          1,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          4,
+          1
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 16,
+        "by_strength": [
+          2,
+          7,
+          7
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          3,
+          9,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          1,
+          8
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          7,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          1,
+          5,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 20,
+        "by_strength": [
+          1,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 6,
+        "by_strength": [
+          0,
+          0,
+          6
+        ]
+      }
+    ],
+    "injection_ledger": [
+      {
+        "tile": 286,
+        "tile_mhz": 804.1472,
+        "amplitude": 0.75,
+        "at_bin": 149.81222598174685,
+        "sweep_bins": 10.706874793801418,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.50251538320207,
+          "reference_max": 1.8353902266426534,
+          "target_min": 1.5092320103483243,
+          "target_spread": 0.9488369214160559,
+          "contrast": 1.3235262589416377
+        },
+        "rank": {
+          "Target only": 398,
+          "ON/OFF rule": 0,
+          "Target minus reference": 336,
+          "Logistic": 314,
+          "RBF SVM": 103,
+          "Boosted trees": 45,
+          "Rule then boosting": 47,
+          "Logistic without OFF": 586
+        }
+      },
+      {
+        "tile": 930,
+        "tile_mhz": 804.476928,
+        "amplitude": 1.5,
+        "at_bin": 81.11689685555834,
+        "sweep_bins": -11.858718921819554,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.932556585586662,
+          "reference_max": 12.844913300137772,
+          "target_min": 5.030355828126291,
+          "target_spread": 2.596541715375626,
+          "contrast": -10.31548586906918
+        },
+        "rank": {
+          "Target only": 136,
+          "ON/OFF rule": 0,
+          "Target minus reference": 978,
+          "Logistic": 968,
+          "RBF SVM": 852,
+          "Boosted trees": 484,
+          "Rule then boosting": 484,
+          "Logistic without OFF": 131
+        }
+      },
+      {
+        "tile": 415,
+        "tile_mhz": 804.213248,
+        "amplitude": 1.5,
+        "at_bin": 195.1125967513272,
+        "sweep_bins": 5.088561336029606,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.804430130604561,
+          "reference_max": 2.1831363970418076,
+          "target_min": 2.2347311254117246,
+          "target_spread": 1.2000141215440778,
+          "contrast": 3.023126971075289
+        },
+        "rank": {
+          "Target only": 208,
+          "ON/OFF rule": 0,
+          "Target minus reference": 46,
+          "Logistic": 35,
+          "RBF SVM": 6,
+          "Boosted trees": 19,
+          "Rule then boosting": 23,
+          "Logistic without OFF": 226
+        }
+      },
+      {
+        "tile": 331,
+        "tile_mhz": 804.17024,
+        "amplitude": 3.0,
+        "at_bin": 112.09772389656982,
+        "sweep_bins": -5.311533267934973,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.617893584246323,
+          "reference_max": 2.792511494286802,
+          "target_min": 3.7688937532051865,
+          "target_spread": 2.626955621119892,
+          "contrast": 7.7811217954214955
+        },
+        "rank": {
+          "Target only": 128,
+          "ON/OFF rule": 10,
+          "Target minus reference": 18,
+          "Logistic": 20,
+          "RBF SVM": 12,
+          "Boosted trees": 5,
+          "Rule then boosting": 10,
+          "Logistic without OFF": 134
+        }
+      },
+      {
+        "tile": 202,
+        "tile_mhz": 804.104192,
+        "amplitude": 1.5,
+        "at_bin": 206.57787752051087,
+        "sweep_bins": 8.16787983984279,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.656070772006252,
+          "reference_max": 1.3564011774680633,
+          "target_min": 2.0041634844876173,
+          "target_spread": 2.1172760708559903,
+          "contrast": 6.306715017185317
+        },
+        "rank": {
+          "Target only": 165,
+          "ON/OFF rule": 0,
+          "Target minus reference": 22,
+          "Logistic": 23,
+          "RBF SVM": 1,
+          "Boosted trees": 16,
+          "Rule then boosting": 20,
+          "Logistic without OFF": 257
+        }
+      },
+      {
+        "tile": 1003,
+        "tile_mhz": 804.514304,
+        "amplitude": 3.0,
+        "at_bin": 134.15099099000525,
+        "sweep_bins": -18.274753289758788,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 26.554946525836094,
+          "reference_max": 16.36281707220992,
+          "target_min": 1.2381894611423743,
+          "target_spread": 10.281355613798029,
+          "contrast": -1.78628399818691
+        },
+        "rank": {
+          "Target only": 41,
+          "ON/OFF rule": 0,
+          "Target minus reference": 817,
+          "Logistic": 670,
+          "RBF SVM": 767,
+          "Boosted trees": 545,
+          "Rule then boosting": 545,
+          "Logistic without OFF": 187
+        }
+      },
+      {
+        "tile": 656,
+        "tile_mhz": 804.33664,
+        "amplitude": 0.75,
+        "at_bin": 55.96891794916423,
+        "sweep_bins": -14.171191387622216,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.476569719672143,
+          "reference_max": 1.6541917507103983,
+          "target_min": 2.1011877265651386,
+          "target_spread": 1.4041587819890864,
+          "contrast": 2.6114255619804227
+        },
+        "rank": {
+          "Target only": 248,
+          "ON/OFF rule": 0,
+          "Target minus reference": 83,
+          "Logistic": 74,
+          "RBF SVM": 14,
+          "Boosted trees": 61,
+          "Rule then boosting": 62,
+          "Logistic without OFF": 481
+        }
+      },
+      {
+        "tile": 103,
+        "tile_mhz": 804.053504,
+        "amplitude": 1.5,
+        "at_bin": 152.8589219936858,
+        "sweep_bins": -19.14435456274478,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.618073447707587,
+          "reference_max": 2.664309532846795,
+          "target_min": 1.5710388684389769,
+          "target_spread": 1.1830889233782413,
+          "contrast": 1.003353969726838
+        },
+        "rank": {
+          "Target only": 237,
+          "ON/OFF rule": 0,
+          "Target minus reference": 417,
+          "Logistic": 329,
+          "RBF SVM": 52,
+          "Boosted trees": 106,
+          "Rule then boosting": 106,
+          "Logistic without OFF": 433
+        }
+      },
+      {
+        "tile": 433,
+        "tile_mhz": 804.222464,
+        "amplitude": 1.5,
+        "at_bin": 128.13850369517877,
+        "sweep_bins": 20.57771595454954,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.76575179270752,
+          "reference_max": 2.4914719802265197,
+          "target_min": 3.5912717671110204,
+          "target_spread": 1.1711005830357661,
+          "contrast": 4.450395737320948
+        },
+        "rank": {
+          "Target only": 161,
+          "ON/OFF rule": 16,
+          "Target minus reference": 24,
+          "Logistic": 25,
+          "RBF SVM": 5,
+          "Boosted trees": 11,
+          "Rule then boosting": 16,
+          "Logistic without OFF": 130
+        }
+      },
+      {
+        "tile": 661,
+        "tile_mhz": 804.3392,
+        "amplitude": 1.5,
+        "at_bin": 122.52654193666751,
+        "sweep_bins": -8.490430424058651,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.278670736766006,
+          "reference_max": 1.9309524400208966,
+          "target_min": 1.7680238850040837,
+          "target_spread": 1.2743264210097696,
+          "contrast": 1.9341630036507187
+        },
+        "rank": {
+          "Target only": 257,
+          "ON/OFF rule": 0,
+          "Target minus reference": 177,
+          "Logistic": 155,
+          "RBF SVM": 24,
+          "Boosted trees": 31,
+          "Rule then boosting": 35,
+          "Logistic without OFF": 515
+        }
+      },
+      {
+        "tile": 587,
+        "tile_mhz": 804.301312,
+        "amplitude": 3.0,
+        "at_bin": 150.74427453951543,
+        "sweep_bins": 11.870672377692479,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 15.467349017885967,
+          "reference_max": 1.6708413062420215,
+          "target_min": 8.580300121211637,
+          "target_spread": 0.2500527897887078,
+          "contrast": 12.573366984090036
+        },
+        "rank": {
+          "Target only": 111,
+          "ON/OFF rule": 8,
+          "Target minus reference": 13,
+          "Logistic": 9,
+          "RBF SVM": 19,
+          "Boosted trees": 10,
+          "Rule then boosting": 8,
+          "Logistic without OFF": 18
+        }
+      },
+      {
+        "tile": 227,
+        "tile_mhz": 804.116992,
+        "amplitude": 0.75,
+        "at_bin": 181.39608682072915,
+        "sweep_bins": 21.747548912305895,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 3.9365585215862,
+          "reference_max": 2.1051993490696326,
+          "target_min": 1.4661278601108596,
+          "target_spread": 0.7558343983889805,
+          "contrast": 0.29024628893666815
+        },
+        "rank": {
+          "Target only": 767,
+          "ON/OFF rule": 0,
+          "Target minus reference": 577,
+          "Logistic": 612,
+          "RBF SVM": 679,
+          "Boosted trees": 762,
+          "Rule then boosting": 762,
+          "Logistic without OFF": 640
+        }
+      },
+      {
+        "tile": 563,
+        "tile_mhz": 804.289024,
+        "amplitude": 1.5,
+        "at_bin": 172.22499531879288,
+        "sweep_bins": 13.09752548669995,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.094297152001316,
+          "reference_max": 3.225569470316696,
+          "target_min": 1.8480936268241985,
+          "target_spread": 1.5895122272353783,
+          "contrast": 1.5074469460697673
+        },
+        "rank": {
+          "Target only": 197,
+          "ON/OFF rule": 0,
+          "Target minus reference": 285,
+          "Logistic": 153,
+          "RBF SVM": 36,
+          "Boosted trees": 220,
+          "Rule then boosting": 220,
+          "Logistic without OFF": 301
+        }
+      },
+      {
+        "tile": 568,
+        "tile_mhz": 804.2915840000001,
+        "amplitude": 3.0,
+        "at_bin": 96.85961159835611,
+        "sweep_bins": 20.060325540351513,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.696504310051404,
+          "reference_max": 2.3050643873089074,
+          "target_min": 4.1835993879444535,
+          "target_spread": 2.241981747344263,
+          "contrast": 7.704015676514752
+        },
+        "rank": {
+          "Target only": 139,
+          "ON/OFF rule": 12,
+          "Target minus reference": 19,
+          "Logistic": 19,
+          "RBF SVM": 8,
+          "Boosted trees": 6,
+          "Rule then boosting": 12,
+          "Logistic without OFF": 128
+        }
+      },
+      {
+        "tile": 649,
+        "tile_mhz": 804.3330559999999,
+        "amplitude": 1.5,
+        "at_bin": 193.07400089287373,
+        "sweep_bins": 6.9638677279115235,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.121163900163294,
+          "reference_max": 2.745774343475351,
+          "target_min": 0.001876213075790374,
+          "target_spread": 2.599942967060924,
+          "contrast": 1.3653432311449087
+        },
+        "rank": {
+          "Target only": 223,
+          "ON/OFF rule": 0,
+          "Target minus reference": 326,
+          "Logistic": 446,
+          "RBF SVM": 141,
+          "Boosted trees": 152,
+          "Rule then boosting": 152,
+          "Logistic without OFF": 958
+        }
+      },
+      {
+        "tile": 250,
+        "tile_mhz": 804.128768,
+        "amplitude": 3.0,
+        "at_bin": 90.11900914853514,
+        "sweep_bins": -2.977925543171782,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 23.17635593155966,
+          "reference_max": 1.5485843808423903,
+          "target_min": 12.29451579234754,
+          "target_spread": 0.7694848219797772,
+          "contrast": 20.494129104133048
+        },
+        "rank": {
+          "Target only": 63,
+          "ON/OFF rule": 1,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 53,
+          "Boosted trees": 2,
+          "Rule then boosting": 1,
+          "Logistic without OFF": 15
+        }
+      },
+      {
+        "tile": 699,
+        "tile_mhz": 804.358656,
+        "amplitude": 0.75,
+        "at_bin": 52.59662248251795,
+        "sweep_bins": -18.453450145056777,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.177405875212727,
+          "reference_max": 2.3750391792172505,
+          "target_min": 0.8234433625837246,
+          "target_spread": 1.2790488212930142,
+          "contrast": 0.06371734684176555
+        },
+        "rank": {
+          "Target only": 570,
+          "ON/OFF rule": 0,
+          "Target minus reference": 625,
+          "Logistic": 689,
+          "RBF SVM": 400,
+          "Boosted trees": 876,
+          "Rule then boosting": 876,
+          "Logistic without OFF": 881
+        }
+      },
+      {
+        "tile": 352,
+        "tile_mhz": 804.180992,
+        "amplitude": 3.0,
+        "at_bin": 184.25379868229746,
+        "sweep_bins": 20.554651401283024,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.88262798049358,
+          "reference_max": 1.181962025293248,
+          "target_min": 8.507506616446372,
+          "target_spread": 0.885069957166751,
+          "contrast": 14.835409700068665
+        },
+        "rank": {
+          "Target only": 101,
+          "ON/OFF rule": 5,
+          "Target minus reference": 9,
+          "Logistic": 7,
+          "RBF SVM": 17,
+          "Boosted trees": 1,
+          "Rule then boosting": 5,
+          "Logistic without OFF": 27
+        }
+      },
+      {
+        "tile": 777,
+        "tile_mhz": 804.398592,
+        "amplitude": 3.0,
+        "at_bin": 95.83825013525029,
+        "sweep_bins": -2.7482421872188176,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.45077836039217,
+          "reference_max": 0.4299382901923074,
+          "target_min": 8.771643340477672,
+          "target_spread": 0.7176170545342191,
+          "contrast": 15.706103397659803
+        },
+        "rank": {
+          "Target only": 108,
+          "ON/OFF rule": 7,
+          "Target minus reference": 6,
+          "Logistic": 6,
+          "RBF SVM": 21,
+          "Boosted trees": 13,
+          "Rule then boosting": 7,
+          "Logistic without OFF": 24
+        }
+      },
+      {
+        "tile": 48,
+        "tile_mhz": 804.025344,
+        "amplitude": 1.5,
+        "at_bin": 76.27125260686881,
+        "sweep_bins": 12.16659869457316,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.58075046339378,
+          "reference_max": 1.9796890046427946,
+          "target_min": 3.254045336759134,
+          "target_spread": 0.8467369059704769,
+          "contrast": 4.151828524167001
+        },
+        "rank": {
+          "Target only": 189,
+          "ON/OFF rule": 17,
+          "Target minus reference": 26,
+          "Logistic": 26,
+          "RBF SVM": 4,
+          "Boosted trees": 12,
+          "Rule then boosting": 17,
+          "Logistic without OFF": 137
+        }
+      },
+      {
+        "tile": 907,
+        "tile_mhz": 804.465152,
+        "amplitude": 0.75,
+        "at_bin": 46.45590149812302,
+        "sweep_bins": -14.212203600141805,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.853363243321228,
+          "reference_max": 4.246456386106517,
+          "target_min": 3.5008379563274286,
+          "target_spread": 0.7307130083790421,
+          "contrast": 0.49828503045941996
+        },
+        "rank": {
+          "Target only": 178,
+          "ON/OFF rule": 0,
+          "Target minus reference": 543,
+          "Logistic": 216,
+          "RBF SVM": 149,
+          "Boosted trees": 364,
+          "Rule then boosting": 364,
+          "Logistic without OFF": 114
+        }
+      },
+      {
+        "tile": 770,
+        "tile_mhz": 804.395008,
+        "amplitude": 3.0,
+        "at_bin": 202.6301330654212,
+        "sweep_bins": -8.10795836241179,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 18.683612120128526,
+          "reference_max": 2.5038412206980634,
+          "target_min": 9.274614479726571,
+          "target_spread": 1.2333760859526932,
+          "contrast": 14.346831911794201
+        },
+        "rank": {
+          "Target only": 88,
+          "ON/OFF rule": 3,
+          "Target minus reference": 10,
+          "Logistic": 10,
+          "RBF SVM": 27,
+          "Boosted trees": 7,
+          "Rule then boosting": 3,
+          "Logistic without OFF": 28
+        }
+      },
+      {
+        "tile": 910,
+        "tile_mhz": 804.466688,
+        "amplitude": 1.5,
+        "at_bin": 78.73167579693417,
+        "sweep_bins": 12.779780675169576,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.964770910682036,
+          "reference_max": 1.1960631598839846,
+          "target_min": 4.594497265324574,
+          "target_spread": 0.5668050663326879,
+          "contrast": 6.8931287487015975
+        },
+        "rank": {
+          "Target only": 159,
+          "ON/OFF rule": 14,
+          "Target minus reference": 20,
+          "Logistic": 18,
+          "RBF SVM": 3,
+          "Boosted trees": 9,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 84
+        }
+      },
+      {
+        "tile": 614,
+        "tile_mhz": 804.3151359999999,
+        "amplitude": 0.75,
+        "at_bin": 131.53815315313193,
+        "sweep_bins": 7.568094289369455,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.7088274601557325,
+          "reference_max": 2.755003932759692,
+          "target_min": -0.20913405175870575,
+          "target_spread": 2.107614946391965,
+          "contrast": -0.0629793264361247
+        },
+        "rank": {
+          "Target only": 320,
+          "ON/OFF rule": 0,
+          "Target minus reference": 654,
+          "Logistic": 780,
+          "RBF SVM": 398,
+          "Boosted trees": 115,
+          "Rule then boosting": 115,
+          "Logistic without OFF": 1001
+        }
+      },
+      {
+        "tile": 728,
+        "tile_mhz": 804.373504,
+        "amplitude": 3.0,
+        "at_bin": 87.20711464232565,
+        "sweep_bins": -19.124332294623557,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 14.940609010867583,
+          "reference_max": 0.5289788193330225,
+          "target_min": 6.238361732361844,
+          "target_spread": 1.6932580860441255,
+          "contrast": 14.02439081965499
+        },
+        "rank": {
+          "Target only": 115,
+          "ON/OFF rule": 9,
+          "Target minus reference": 11,
+          "Logistic": 12,
+          "RBF SVM": 11,
+          "Boosted trees": 14,
+          "Rule then boosting": 9,
+          "Logistic without OFF": 76
+        }
+      },
+      {
+        "tile": 398,
+        "tile_mhz": 804.2045439999999,
+        "amplitude": 0.75,
+        "at_bin": 185.89378152819637,
+        "sweep_bins": -21.833991905417136,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.948498613479021,
+          "reference_max": 3.169485017291792,
+          "target_min": 1.0520135622419393,
+          "target_spread": 1.28106798062774,
+          "contrast": -0.541210470298684
+        },
+        "rank": {
+          "Target only": 285,
+          "ON/OFF rule": 0,
+          "Target minus reference": 723,
+          "Logistic": 757,
+          "RBF SVM": 213,
+          "Boosted trees": 208,
+          "Rule then boosting": 208,
+          "Logistic without OFF": 699
+        }
+      },
+      {
+        "tile": 847,
+        "tile_mhz": 804.434432,
+        "amplitude": 0.75,
+        "at_bin": 205.45382569666106,
+        "sweep_bins": 7.044796924588422,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.164744361006673,
+          "reference_max": 2.078700292143284,
+          "target_min": 3.2264738553391052,
+          "target_spread": 0.4359174804333886,
+          "contrast": 2.5643298413062374
+        },
+        "rank": {
+          "Target only": 222,
+          "ON/OFF rule": 19,
+          "Target minus reference": 86,
+          "Logistic": 31,
+          "RBF SVM": 18,
+          "Boosted trees": 59,
+          "Rule then boosting": 19,
+          "Logistic without OFF": 139
+        }
+      },
+      {
+        "tile": 643,
+        "tile_mhz": 804.329984,
+        "amplitude": 1.5,
+        "at_bin": 115.40242852035371,
+        "sweep_bins": 6.9370372481416105,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.769240733965788,
+          "reference_max": 2.6638568072154403,
+          "target_min": 4.244254813135201,
+          "target_spread": 0.6449597417049647,
+          "contrast": 4.155305399780434
+        },
+        "rank": {
+          "Target only": 160,
+          "ON/OFF rule": 15,
+          "Target minus reference": 25,
+          "Logistic": 22,
+          "RBF SVM": 7,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 93
+        }
+      },
+      {
+        "tile": 964,
+        "tile_mhz": 804.494336,
+        "amplitude": 0.75,
+        "at_bin": 66.43071722017436,
+        "sweep_bins": -16.231666693564947,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 18.448542025018416,
+          "reference_max": 19.674963762145325,
+          "target_min": 0.9283399233557778,
+          "target_spread": 7.018575793093975,
+          "contrast": -15.629494848093788
+        },
+        "rank": {
+          "Target only": 89,
+          "ON/OFF rule": 0,
+          "Target minus reference": 1005,
+          "Logistic": 1016,
+          "RBF SVM": 637,
+          "Boosted trees": 544,
+          "Rule then boosting": 544,
+          "Logistic without OFF": 297
+        }
+      },
+      {
+        "tile": 432,
+        "tile_mhz": 804.221952,
+        "amplitude": 0.75,
+        "at_bin": 145.48505274856592,
+        "sweep_bins": 14.455547715030121,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.493185713153487,
+          "reference_max": 2.268788333328229,
+          "target_min": 2.311794922578249,
+          "target_spread": 0.6569307760014136,
+          "contrast": 1.5635290482094812
+        },
+        "rank": {
+          "Target only": 245,
+          "ON/OFF rule": 0,
+          "Target minus reference": 271,
+          "Logistic": 133,
+          "RBF SVM": 35,
+          "Boosted trees": 111,
+          "Rule then boosting": 111,
+          "Logistic without OFF": 207
+        }
+      },
+      {
+        "tile": 628,
+        "tile_mhz": 804.322304,
+        "amplitude": 3.0,
+        "at_bin": 97.18792261439154,
+        "sweep_bins": 12.643330727293538,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.861095711036402,
+          "reference_max": 1.1933979856302546,
+          "target_min": 3.6671087481884332,
+          "target_spread": 3.3463856474903717,
+          "contrast": 9.794069766274449
+        },
+        "rank": {
+          "Target only": 138,
+          "ON/OFF rule": 11,
+          "Target minus reference": 16,
+          "Logistic": 16,
+          "RBF SVM": 9,
+          "Boosted trees": 34,
+          "Rule then boosting": 11,
+          "Logistic without OFF": 164
+        }
+      },
+      {
+        "tile": 264,
+        "tile_mhz": 804.135936,
+        "amplitude": 1.5,
+        "at_bin": 144.90193097970797,
+        "sweep_bins": -1.4954144582757003,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.802270777795732,
+          "reference_max": 0.8570791390216772,
+          "target_min": 0.5142995159396434,
+          "target_spread": 2.8249500804745185,
+          "contrast": 6.317766162902798
+        },
+        "rank": {
+          "Target only": 181,
+          "ON/OFF rule": 0,
+          "Target minus reference": 21,
+          "Logistic": 27,
+          "RBF SVM": 10,
+          "Boosted trees": 18,
+          "Rule then boosting": 22,
+          "Logistic without OFF": 753
+        }
+      },
+      {
+        "tile": 354,
+        "tile_mhz": 804.182016,
+        "amplitude": 0.75,
+        "at_bin": 121.34201059187276,
+        "sweep_bins": 5.99279279107499,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.296531371747043,
+          "reference_max": 2.58903339416715,
+          "target_min": 1.035135831286129,
+          "target_spread": 1.2467137217018525,
+          "contrast": -0.18780600944296122
+        },
+        "rank": {
+          "Target only": 487,
+          "ON/OFF rule": 0,
+          "Target minus reference": 677,
+          "Logistic": 723,
+          "RBF SVM": 334,
+          "Boosted trees": 240,
+          "Rule then boosting": 240,
+          "Logistic without OFF": 827
+        }
+      },
+      {
+        "tile": 872,
+        "tile_mhz": 804.447232,
+        "amplitude": 3.0,
+        "at_bin": 123.11861674135973,
+        "sweep_bins": 8.586435217731353,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 18.771208209149137,
+          "reference_max": 2.817321200081926,
+          "target_min": 9.931752877447678,
+          "target_spread": 0.6406321427562075,
+          "contrast": 13.89146474936632
+        },
+        "rank": {
+          "Target only": 87,
+          "ON/OFF rule": 2,
+          "Target minus reference": 12,
+          "Logistic": 8,
+          "RBF SVM": 40,
+          "Boosted trees": 8,
+          "Rule then boosting": 2,
+          "Logistic without OFF": 17
+        }
+      },
+      {
+        "tile": 531,
+        "tile_mhz": 804.27264,
+        "amplitude": 3.0,
+        "at_bin": 46.24340694139329,
+        "sweep_bins": 21.484540764414923,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 10.769852567926424,
+          "reference_max": 0.9577111117780752,
+          "target_min": 3.2504461360026564,
+          "target_spread": 2.238103585611308,
+          "contrast": 9.111048263353522
+        },
+        "rank": {
+          "Target only": 146,
+          "ON/OFF rule": 13,
+          "Target minus reference": 17,
+          "Logistic": 17,
+          "RBF SVM": 2,
+          "Boosted trees": 4,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 151
+        }
+      },
+      {
+        "tile": 82,
+        "tile_mhz": 804.042752,
+        "amplitude": 0.75,
+        "at_bin": 133.3573351899933,
+        "sweep_bins": 6.90294358014156,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.157202812250024,
+          "reference_max": 0.860405222325325,
+          "target_min": 2.179116031366854,
+          "target_spread": 0.5788576255320841,
+          "contrast": 3.666937252084966
+        },
+        "rank": {
+          "Target only": 265,
+          "ON/OFF rule": 0,
+          "Target minus reference": 29,
+          "Logistic": 28,
+          "RBF SVM": 32,
+          "Boosted trees": 53,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 233
+        }
+      }
+    ]
+  },
+  {
+    "day": "parkes-2025-09-12",
+    "n_tiles": 1024,
+    "n_planted": 36,
+    "search_matches": 27,
+    "background_matches": 0,
+    "search_by_strength": [
+      6,
+      10,
+      11
+    ],
+    "integration_rows": 20,
+    "scan_span_minutes": 33.883333333302296,
+    "channel_hz": 2.0,
+    "max_search_drift_hz_s": 0.023610427939028025,
+    "source_urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_18846_6704918083_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_19193_6704919406_3IATLAS_R_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_19543_6704920742_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_19893_6704922077_3IATLAS_R_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_20244_6704923416_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Sep_12_2025/blc00/guppi_60930_20594_6704924751_3IATLAS_R_0001.0000.h5"
+    ],
+    "gate_checks": [
+      {
+        "threshold": 2,
+        "eligible": 91,
+        "reviewed": 20,
+        "recovered": 16
+      },
+      {
+        "threshold": 3,
+        "eligible": 17,
+        "reviewed": 17,
+        "recovered": 17
+      },
+      {
+        "threshold": 4,
+        "eligible": 14,
+        "reviewed": 14,
+        "recovered": 14
+      }
+    ],
+    "rows": [
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 12,
+        "by_strength": [
+          0,
+          1,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 20,
+        "by_strength": [
+          0,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          3,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 20,
+        "by_strength": [
+          0,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 25,
+        "by_strength": [
+          4,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 26,
+        "by_strength": [
+          5,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 20,
+        "by_strength": [
+          1,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 25,
+        "by_strength": [
+          4,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 20,
+        "by_strength": [
+          1,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 25,
+        "by_strength": [
+          4,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 2,
+        "by_strength": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 11,
+        "by_strength": [
+          0,
+          4,
+          7
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 13,
+        "by_strength": [
+          0,
+          2,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 2,
+        "by_strength": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 7,
+        "by_strength": [
+          0,
+          0,
+          7
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 16,
+        "by_strength": [
+          0,
+          5,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          1,
+          7,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          1,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          2,
+          10,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 1,
+        "by_strength": [
+          0,
+          0,
+          1
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          1,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 11,
+        "by_strength": [
+          0,
+          4,
+          7
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 17,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 13,
+        "by_strength": [
+          0,
+          2,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          1,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 11,
+        "by_strength": [
+          0,
+          1,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          1,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          7,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 16,
+        "by_strength": [
+          1,
+          7,
+          8
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 20,
+        "by_strength": [
+          1,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          2,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          4,
+          6
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 2,
+        "by_strength": [
+          0,
+          0,
+          2
+        ]
+      }
+    ],
+    "injection_ledger": [
+      {
+        "tile": 200,
+        "tile_mhz": 804.103168,
+        "amplitude": 0.75,
+        "at_bin": 128.0560903750061,
+        "sweep_bins": -15.438514024200998,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.568237627767207,
+          "reference_max": 1.22689232529242,
+          "target_min": 1.3157630277962997,
+          "target_spread": 1.0568431884963818,
+          "contrast": 2.4431977849444135
+        },
+        "rank": {
+          "Target only": 281,
+          "ON/OFF rule": 0,
+          "Target minus reference": 110,
+          "Logistic": 101,
+          "RBF SVM": 79,
+          "Boosted trees": 82,
+          "Rule then boosting": 82,
+          "Logistic without OFF": 592
+        }
+      },
+      {
+        "tile": 818,
+        "tile_mhz": 804.419584,
+        "amplitude": 3.0,
+        "at_bin": 115.95133749513178,
+        "sweep_bins": -20.916830061204074,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 18.421140022208878,
+          "reference_max": 1.393588653657131,
+          "target_min": 9.621339618414504,
+          "target_spread": 0.7319551583941301,
+          "contrast": 16.00737366922322
+        },
+        "rank": {
+          "Target only": 59,
+          "ON/OFF rule": 2,
+          "Target minus reference": 7,
+          "Logistic": 8,
+          "RBF SVM": 18,
+          "Boosted trees": 6,
+          "Rule then boosting": 2,
+          "Logistic without OFF": 22
+        }
+      },
+      {
+        "tile": 447,
+        "tile_mhz": 804.229632,
+        "amplitude": 0.75,
+        "at_bin": 135.27307340020727,
+        "sweep_bins": 1.7950323451973489,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.7741550319379975,
+          "reference_max": 1.9545276527967501,
+          "target_min": 1.588723210181692,
+          "target_spread": 0.8259752045019254,
+          "contrast": 1.3888138324956842
+        },
+        "rank": {
+          "Target only": 245,
+          "ON/OFF rule": 0,
+          "Target minus reference": 376,
+          "Logistic": 242,
+          "RBF SVM": 72,
+          "Boosted trees": 108,
+          "Rule then boosting": 108,
+          "Logistic without OFF": 346
+        }
+      },
+      {
+        "tile": 886,
+        "tile_mhz": 804.4544,
+        "amplitude": 0.75,
+        "at_bin": 128.28815871443666,
+        "sweep_bins": 12.712498053555848,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.589276016137337,
+          "reference_max": 2.700742750647685,
+          "target_min": 1.910025768150094,
+          "target_spread": 0.9686809153515822,
+          "contrast": 0.9114523538422237
+        },
+        "rank": {
+          "Target only": 192,
+          "ON/OFF rule": 0,
+          "Target minus reference": 518,
+          "Logistic": 316,
+          "RBF SVM": 44,
+          "Boosted trees": 55,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 264
+        }
+      },
+      {
+        "tile": 652,
+        "tile_mhz": 804.334592,
+        "amplitude": 1.5,
+        "at_bin": 81.00283013059891,
+        "sweep_bins": 1.173343658596199,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.683875693904393,
+          "reference_max": 1.1850207488416857,
+          "target_min": 0.09997870065262854,
+          "target_spread": 2.7229865937484723,
+          "contrast": 4.631359548887276
+        },
+        "rank": {
+          "Target only": 168,
+          "ON/OFF rule": 0,
+          "Target minus reference": 26,
+          "Logistic": 30,
+          "RBF SVM": 38,
+          "Boosted trees": 25,
+          "Rule then boosting": 25,
+          "Logistic without OFF": 153
+        }
+      },
+      {
+        "tile": 947,
+        "tile_mhz": 804.485632,
+        "amplitude": 3.0,
+        "at_bin": 60.88448601502633,
+        "sweep_bins": 8.231571033393994,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 15.032287504661884,
+          "reference_max": 9.472272400544972,
+          "target_min": 0.06834520354592961,
+          "target_spread": 6.253767410638052,
+          "contrast": -1.3741695562144223
+        },
+        "rank": {
+          "Target only": 86,
+          "ON/OFF rule": 0,
+          "Target minus reference": 860,
+          "Logistic": 354,
+          "RBF SVM": 364,
+          "Boosted trees": 485,
+          "Rule then boosting": 485,
+          "Logistic without OFF": 68
+        }
+      },
+      {
+        "tile": 720,
+        "tile_mhz": 804.369408,
+        "amplitude": 0.75,
+        "at_bin": 129.27858742151238,
+        "sweep_bins": 3.231141003139868,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.310673354002675,
+          "reference_max": 1.3554507308646968,
+          "target_min": 1.801483358608441,
+          "target_spread": 0.5485002713557285,
+          "contrast": 1.962963820988652
+        },
+        "rank": {
+          "Target only": 391,
+          "ON/OFF rule": 0,
+          "Target minus reference": 215,
+          "Logistic": 188,
+          "RBF SVM": 202,
+          "Boosted trees": 182,
+          "Rule then boosting": 182,
+          "Logistic without OFF": 369
+        }
+      },
+      {
+        "tile": 451,
+        "tile_mhz": 804.23168,
+        "amplitude": 0.75,
+        "at_bin": 71.8109767645717,
+        "sweep_bins": -21.08959865923376,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.642028095161644,
+          "reference_max": 2.0951815949555765,
+          "target_min": 1.9582202562035025,
+          "target_spread": 0.5991579269374161,
+          "contrast": 1.0130671216153893
+        },
+        "rank": {
+          "Target only": 270,
+          "ON/OFF rule": 0,
+          "Target minus reference": 482,
+          "Logistic": 401,
+          "RBF SVM": 156,
+          "Boosted trees": 451,
+          "Rule then boosting": 451,
+          "Logistic without OFF": 315
+        }
+      },
+      {
+        "tile": 186,
+        "tile_mhz": 804.096,
+        "amplitude": 0.75,
+        "at_bin": 105.84467484780961,
+        "sweep_bins": -19.587881758071312,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.119652527364951,
+          "reference_max": 1.693280120106199,
+          "target_min": 0.9653984910925827,
+          "target_spread": 1.0455310441855863,
+          "contrast": 1.1868053278946835
+        },
+        "rank": {
+          "Target only": 521,
+          "ON/OFF rule": 0,
+          "Target minus reference": 428,
+          "Logistic": 406,
+          "RBF SVM": 261,
+          "Boosted trees": 633,
+          "Rule then boosting": 633,
+          "Logistic without OFF": 668
+        }
+      },
+      {
+        "tile": 99,
+        "tile_mhz": 804.051456,
+        "amplitude": 0.75,
+        "at_bin": 50.88499441163359,
+        "sweep_bins": 1.8276112810782195,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.088002124826136,
+          "reference_max": 1.935760544029446,
+          "target_min": 2.1102569533083684,
+          "target_spread": 0.26107808171849306,
+          "contrast": 0.7351665112799646
+        },
+        "rank": {
+          "Target only": 545,
+          "ON/OFF rule": 0,
+          "Target minus reference": 562,
+          "Logistic": 563,
+          "RBF SVM": 805,
+          "Boosted trees": 974,
+          "Rule then boosting": 974,
+          "Logistic without OFF": 269
+        }
+      },
+      {
+        "tile": 113,
+        "tile_mhz": 804.058624,
+        "amplitude": 3.0,
+        "at_bin": 182.67935606526322,
+        "sweep_bins": -16.607225470939788,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 13.105451763972885,
+          "reference_max": 1.261104244676445,
+          "target_min": 4.198373213540422,
+          "target_spread": 2.4055522122881747,
+          "contrast": 10.92115513855251
+        },
+        "rank": {
+          "Target only": 103,
+          "ON/OFF rule": 8,
+          "Target minus reference": 13,
+          "Logistic": 18,
+          "RBF SVM": 11,
+          "Boosted trees": 11,
+          "Rule then boosting": 8,
+          "Logistic without OFF": 133
+        }
+      },
+      {
+        "tile": 176,
+        "tile_mhz": 804.09088,
+        "amplitude": 3.0,
+        "at_bin": 109.86526209091079,
+        "sweep_bins": 16.483990415627645,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.595368474506856,
+          "reference_max": 1.119060778158737,
+          "target_min": 3.2553461499250607,
+          "target_spread": 2.5134396235377072,
+          "contrast": 9.657098349978359
+        },
+        "rank": {
+          "Target only": 113,
+          "ON/OFF rule": 11,
+          "Target minus reference": 15,
+          "Logistic": 21,
+          "RBF SVM": 9,
+          "Boosted trees": 12,
+          "Rule then boosting": 11,
+          "Logistic without OFF": 150
+        }
+      },
+      {
+        "tile": 522,
+        "tile_mhz": 804.268032,
+        "amplitude": 1.5,
+        "at_bin": 62.047652588300934,
+        "sweep_bins": -20.15235760389702,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.721256649410982,
+          "reference_max": 1.050969819612328,
+          "target_min": 3.4113147147599854,
+          "target_spread": 1.5246896262703442,
+          "contrast": 6.900923524620932
+        },
+        "rank": {
+          "Target only": 137,
+          "ON/OFF rule": 16,
+          "Target minus reference": 21,
+          "Logistic": 28,
+          "RBF SVM": 4,
+          "Boosted trees": 8,
+          "Rule then boosting": 16,
+          "Logistic without OFF": 183
+        }
+      },
+      {
+        "tile": 11,
+        "tile_mhz": 804.0064,
+        "amplitude": 0.75,
+        "at_bin": 98.45224878874431,
+        "sweep_bins": -19.78241140275307,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.496192369714852,
+          "reference_max": 2.175504462222897,
+          "target_min": 2.341799351114681,
+          "target_spread": 0.23330994145431116,
+          "contrast": 0.7281081090519876
+        },
+        "rank": {
+          "Target only": 307,
+          "ON/OFF rule": 0,
+          "Target minus reference": 565,
+          "Logistic": 498,
+          "RBF SVM": 591,
+          "Boosted trees": 838,
+          "Rule then boosting": 838,
+          "Logistic without OFF": 181
+        }
+      },
+      {
+        "tile": 843,
+        "tile_mhz": 804.432384,
+        "amplitude": 3.0,
+        "at_bin": 204.5032994482694,
+        "sweep_bins": 19.258102667850522,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.39952979027557,
+          "reference_max": 2.701029356040309,
+          "target_min": 5.5357533038017355,
+          "target_spread": 1.4745781855339213,
+          "contrast": 7.721209712878709
+        },
+        "rank": {
+          "Target only": 107,
+          "ON/OFF rule": 10,
+          "Target minus reference": 19,
+          "Logistic": 20,
+          "RBF SVM": 7,
+          "Boosted trees": 1,
+          "Rule then boosting": 10,
+          "Logistic without OFF": 105
+        }
+      },
+      {
+        "tile": 292,
+        "tile_mhz": 804.150272,
+        "amplitude": 1.5,
+        "at_bin": 81.26105972407541,
+        "sweep_bins": -21.27052663116752,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 9.632033573380143,
+          "reference_max": 2.4047702237407775,
+          "target_min": 4.179564308153361,
+          "target_spread": 1.3541347278049956,
+          "contrast": 5.46684936533234
+        },
+        "rank": {
+          "Target only": 125,
+          "ON/OFF rule": 13,
+          "Target minus reference": 25,
+          "Logistic": 26,
+          "RBF SVM": 3,
+          "Boosted trees": 16,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 140
+        }
+      },
+      {
+        "tile": 801,
+        "tile_mhz": 804.41088,
+        "amplitude": 1.5,
+        "at_bin": 198.23560009902485,
+        "sweep_bins": -20.119000597305494,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.868046640609085,
+          "reference_max": 1.3741671932177537,
+          "target_min": 2.248130140764951,
+          "target_spread": 1.9623874407505029,
+          "contrast": 5.487919243861618
+        },
+        "rank": {
+          "Target only": 146,
+          "ON/OFF rule": 0,
+          "Target minus reference": 24,
+          "Logistic": 32,
+          "RBF SVM": 5,
+          "Boosted trees": 19,
+          "Rule then boosting": 19,
+          "Logistic without OFF": 308
+        }
+      },
+      {
+        "tile": 109,
+        "tile_mhz": 804.056576,
+        "amplitude": 1.5,
+        "at_bin": 177.65790714521503,
+        "sweep_bins": 2.609711847217227,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.282471461329989,
+          "reference_max": 1.4227816733253085,
+          "target_min": 6.010296770669756,
+          "target_spread": 0.3587284936258146,
+          "contrast": 8.818141315052689
+        },
+        "rank": {
+          "Target only": 117,
+          "ON/OFF rule": 12,
+          "Target minus reference": 17,
+          "Logistic": 17,
+          "RBF SVM": 8,
+          "Boosted trees": 9,
+          "Rule then boosting": 12,
+          "Logistic without OFF": 43
+        }
+      },
+      {
+        "tile": 147,
+        "tile_mhz": 804.0760319999999,
+        "amplitude": 1.5,
+        "at_bin": 171.75178370448145,
+        "sweep_bins": 12.300070416471925,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 9.286382151162131,
+          "reference_max": 1.762188031970422,
+          "target_min": 4.2561741002001705,
+          "target_spread": 0.9724799717846027,
+          "contrast": 6.234182947299551
+        },
+        "rank": {
+          "Target only": 131,
+          "ON/OFF rule": 15,
+          "Target minus reference": 22,
+          "Logistic": 24,
+          "RBF SVM": 1,
+          "Boosted trees": 2,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 115
+        }
+      },
+      {
+        "tile": 572,
+        "tile_mhz": 804.293632,
+        "amplitude": 0.75,
+        "at_bin": 110.77622883402289,
+        "sweep_bins": -1.454660263381946,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.089931363511946,
+          "reference_max": 1.1221733468423218,
+          "target_min": 1.7561247498807833,
+          "target_spread": 0.8506690961538839,
+          "contrast": 3.1462701118814325
+        },
+        "rank": {
+          "Target only": 208,
+          "ON/OFF rule": 0,
+          "Target minus reference": 56,
+          "Logistic": 45,
+          "RBF SVM": 42,
+          "Boosted trees": 40,
+          "Rule then boosting": 40,
+          "Logistic without OFF": 300
+        }
+      },
+      {
+        "tile": 370,
+        "tile_mhz": 804.190208,
+        "amplitude": 3.0,
+        "at_bin": 132.7397677898841,
+        "sweep_bins": 12.439142769206619,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 19.06760594549061,
+          "reference_max": 1.826884401273912,
+          "target_min": 9.138575865330067,
+          "target_spread": 1.4157597077375272,
+          "contrast": 15.903349342929145
+        },
+        "rank": {
+          "Target only": 54,
+          "ON/OFF rule": 1,
+          "Target minus reference": 8,
+          "Logistic": 9,
+          "RBF SVM": 19,
+          "Boosted trees": 7,
+          "Rule then boosting": 1,
+          "Logistic without OFF": 53
+        }
+      },
+      {
+        "tile": 627,
+        "tile_mhz": 804.321792,
+        "amplitude": 0.75,
+        "at_bin": 66.89984369555539,
+        "sweep_bins": 4.050040078043217,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.310790809361571,
+          "reference_max": 1.5097438056922956,
+          "target_min": 1.9707628673478168,
+          "target_spread": 0.5471615307065476,
+          "contrast": 1.6958378314901208
+        },
+        "rank": {
+          "Target only": 390,
+          "ON/OFF rule": 0,
+          "Target minus reference": 285,
+          "Logistic": 276,
+          "RBF SVM": 197,
+          "Boosted trees": 254,
+          "Rule then boosting": 254,
+          "Logistic without OFF": 432
+        }
+      },
+      {
+        "tile": 380,
+        "tile_mhz": 804.195328,
+        "amplitude": 0.75,
+        "at_bin": 200.81609792326404,
+        "sweep_bins": -0.16055059704917696,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.811333497972059,
+          "reference_max": 1.2733102437580683,
+          "target_min": 2.4577924346242543,
+          "target_spread": 1.208678963134991,
+          "contrast": 3.6058954619851726
+        },
+        "rank": {
+          "Target only": 187,
+          "ON/OFF rule": 0,
+          "Target minus reference": 37,
+          "Logistic": 40,
+          "RBF SVM": 15,
+          "Boosted trees": 22,
+          "Rule then boosting": 22,
+          "Logistic without OFF": 574
+        }
+      },
+      {
+        "tile": 534,
+        "tile_mhz": 804.274176,
+        "amplitude": 1.5,
+        "at_bin": 151.05759034348898,
+        "sweep_bins": 18.325657038440404,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 9.474515595119751,
+          "reference_max": 1.3752379117269535,
+          "target_min": 4.698105541254225,
+          "target_spread": 0.8316669597189373,
+          "contrast": 7.0925336595137445
+        },
+        "rank": {
+          "Target only": 126,
+          "ON/OFF rule": 14,
+          "Target minus reference": 20,
+          "Logistic": 23,
+          "RBF SVM": 2,
+          "Boosted trees": 4,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 102
+        }
+      },
+      {
+        "tile": 787,
+        "tile_mhz": 804.403712,
+        "amplitude": 0.75,
+        "at_bin": 94.43949339597367,
+        "sweep_bins": -1.2445880765345514,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.9137791664340496,
+          "reference_max": 6.053910690394622,
+          "target_min": 1.3466924197929295,
+          "target_spread": 1.7225539340470208,
+          "contrast": -5.571901733813813
+        },
+        "rank": {
+          "Target only": 227,
+          "ON/OFF rule": 0,
+          "Target minus reference": 942,
+          "Logistic": 1019,
+          "RBF SVM": 602,
+          "Boosted trees": 678,
+          "Rule then boosting": 678,
+          "Logistic without OFF": 972
+        }
+      },
+      {
+        "tile": 884,
+        "tile_mhz": 804.4533759999999,
+        "amplitude": 1.5,
+        "at_bin": 147.34268703625912,
+        "sweep_bins": -5.7064610385030825,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.0446441635158195,
+          "reference_max": 1.015996498030116,
+          "target_min": 3.3386169583736556,
+          "target_spread": 0.10751321339406726,
+          "contrast": 4.284886608615606
+        },
+        "rank": {
+          "Target only": 182,
+          "ON/OFF rule": 17,
+          "Target minus reference": 28,
+          "Logistic": 35,
+          "RBF SVM": 50,
+          "Boosted trees": 17,
+          "Rule then boosting": 17,
+          "Logistic without OFF": 96
+        }
+      },
+      {
+        "tile": 570,
+        "tile_mhz": 804.292608,
+        "amplitude": 3.0,
+        "at_bin": 50.53104728366594,
+        "sweep_bins": 18.678715295778915,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 17.16095729057709,
+          "reference_max": 0.5191357686921113,
+          "target_min": 7.2956033906664794,
+          "target_spread": 1.9164179759746358,
+          "contrast": 16.26178776317603
+        },
+        "rank": {
+          "Target only": 68,
+          "ON/OFF rule": 4,
+          "Target minus reference": 6,
+          "Logistic": 13,
+          "RBF SVM": 29,
+          "Boosted trees": 15,
+          "Rule then boosting": 4,
+          "Logistic without OFF": 85
+        }
+      },
+      {
+        "tile": 330,
+        "tile_mhz": 804.169728,
+        "amplitude": 3.0,
+        "at_bin": 128.17187942250908,
+        "sweep_bins": 16.03380470434503,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.846536076427515,
+          "reference_max": 2.174959826677688,
+          "target_min": 4.363584589039407,
+          "target_spread": 2.206830017848771,
+          "contrast": 9.079395152200561
+        },
+        "rank": {
+          "Target only": 105,
+          "ON/OFF rule": 9,
+          "Target minus reference": 16,
+          "Logistic": 19,
+          "RBF SVM": 10,
+          "Boosted trees": 14,
+          "Rule then boosting": 9,
+          "Logistic without OFF": 127
+        }
+      },
+      {
+        "tile": 964,
+        "tile_mhz": 804.494336,
+        "amplitude": 1.5,
+        "at_bin": 156.4281736547178,
+        "sweep_bins": 6.069055310009979,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 19.882317221020593,
+          "reference_max": 12.778908760610285,
+          "target_min": -0.692590407885977,
+          "target_spread": 8.632419569367599,
+          "contrast": -2.2514020176434535
+        },
+        "rank": {
+          "Target only": 49,
+          "ON/OFF rule": 0,
+          "Target minus reference": 892,
+          "Logistic": 145,
+          "RBF SVM": 393,
+          "Boosted trees": 217,
+          "Rule then boosting": 217,
+          "Logistic without OFF": 17
+        }
+      },
+      {
+        "tile": 83,
+        "tile_mhz": 804.043264,
+        "amplitude": 1.5,
+        "at_bin": 59.50690551619152,
+        "sweep_bins": 2.513185425872006,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.952224743153336,
+          "reference_max": 1.4774309669064936,
+          "target_min": 1.8085452813630039,
+          "target_spread": 0.9067418586648496,
+          "contrast": 2.3932392437956773
+        },
+        "rank": {
+          "Target only": 222,
+          "ON/OFF rule": 0,
+          "Target minus reference": 122,
+          "Logistic": 86,
+          "RBF SVM": 43,
+          "Boosted trees": 69,
+          "Rule then boosting": 69,
+          "Logistic without OFF": 435
+        }
+      },
+      {
+        "tile": 193,
+        "tile_mhz": 804.099584,
+        "amplitude": 3.0,
+        "at_bin": 78.66989818400597,
+        "sweep_bins": -19.573032400288476,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.090974921734304,
+          "reference_max": 1.8345304104647817,
+          "target_min": 7.545588973436974,
+          "target_spread": 2.433737684857044,
+          "contrast": 12.913475042779115
+        },
+        "rank": {
+          "Target only": 75,
+          "ON/OFF rule": 6,
+          "Target minus reference": 12,
+          "Logistic": 14,
+          "RBF SVM": 27,
+          "Boosted trees": 13,
+          "Rule then boosting": 6,
+          "Logistic without OFF": 128
+        }
+      },
+      {
+        "tile": 389,
+        "tile_mhz": 804.199936,
+        "amplitude": 3.0,
+        "at_bin": 167.5236786077457,
+        "sweep_bins": 15.869892056567842,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 15.784074164683531,
+          "reference_max": 1.396718388809545,
+          "target_min": 7.512444253969159,
+          "target_spread": 1.1835110909242015,
+          "contrast": 13.364886951399658
+        },
+        "rank": {
+          "Target only": 78,
+          "ON/OFF rule": 7,
+          "Target minus reference": 11,
+          "Logistic": 12,
+          "RBF SVM": 12,
+          "Boosted trees": 3,
+          "Rule then boosting": 7,
+          "Logistic without OFF": 65
+        }
+      },
+      {
+        "tile": 975,
+        "tile_mhz": 804.499968,
+        "amplitude": 1.5,
+        "at_bin": 155.95596274662927,
+        "sweep_bins": 3.528544245742296,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.32599927820099,
+          "reference_max": 20.22269737517019,
+          "target_min": -0.45664534394516726,
+          "target_spread": 7.130182720958436,
+          "contrast": -18.700740041683552
+        },
+        "rank": {
+          "Target only": 74,
+          "ON/OFF rule": 0,
+          "Target minus reference": 1009,
+          "Logistic": 911,
+          "RBF SVM": 499,
+          "Boosted trees": 222,
+          "Rule then boosting": 222,
+          "Logistic without OFF": 36
+        }
+      },
+      {
+        "tile": 321,
+        "tile_mhz": 804.16512,
+        "amplitude": 1.5,
+        "at_bin": 48.73120905099942,
+        "sweep_bins": -7.619814404801035,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.30446664946613,
+          "reference_max": 2.093426989917995,
+          "target_min": 2.545936814235815,
+          "target_spread": 1.7321422447481991,
+          "contrast": 3.678544740992183
+        },
+        "rank": {
+          "Target only": 155,
+          "ON/OFF rule": 0,
+          "Target minus reference": 33,
+          "Logistic": 37,
+          "RBF SVM": 6,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 427
+        }
+      },
+      {
+        "tile": 13,
+        "tile_mhz": 804.007424,
+        "amplitude": 3.0,
+        "at_bin": 70.18607912374802,
+        "sweep_bins": -3.364817320229406,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 18.27440503686547,
+          "reference_max": 1.9615563088539547,
+          "target_min": 8.204400941932867,
+          "target_spread": 1.9509134178165064,
+          "contrast": 14.876889848023152
+        },
+        "rank": {
+          "Target only": 60,
+          "ON/OFF rule": 3,
+          "Target minus reference": 9,
+          "Logistic": 11,
+          "RBF SVM": 22,
+          "Boosted trees": 10,
+          "Rule then boosting": 3,
+          "Logistic without OFF": 81
+        }
+      },
+      {
+        "tile": 747,
+        "tile_mhz": 804.383232,
+        "amplitude": 3.0,
+        "at_bin": 155.6900146208751,
+        "sweep_bins": 6.159419278703943,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.56844893099367,
+          "reference_max": 1.7164449369906056,
+          "target_min": 8.443859747470114,
+          "target_spread": 0.8573352694040053,
+          "contrast": 13.595479091731583
+        },
+        "rank": {
+          "Target only": 73,
+          "ON/OFF rule": 5,
+          "Target minus reference": 10,
+          "Logistic": 10,
+          "RBF SVM": 14,
+          "Boosted trees": 5,
+          "Rule then boosting": 5,
+          "Logistic without OFF": 38
+        }
+      }
+    ]
+  },
+  {
+    "day": "parkes-2025-10-05",
+    "n_tiles": 1024,
+    "n_planted": 36,
+    "search_matches": 27,
+    "background_matches": 0,
+    "search_by_strength": [
+      7,
+      9,
+      11
+    ],
+    "integration_rows": 20,
+    "scan_span_minutes": 33.53333333530464,
+    "channel_hz": 2.0,
+    "max_search_drift_hz_s": 0.02385685884551603,
+    "source_urls": [
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_19456_6712500976_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_19802_6712502296_3IATLAS_R_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_20143_6712503597_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_20494_6712504936_3IATLAS_R_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_20841_6712506259_3IATLAS_S_0001.0000.h5",
+      "https://bldata.berkeley.edu/ATLAS/PKS_Oct_05_2025/blc00/guppi_60953_21183_6712507564_3IATLAS_R_0001.0000.h5"
+    ],
+    "gate_checks": [
+      {
+        "threshold": 2,
+        "eligible": 78,
+        "reviewed": 20,
+        "recovered": 13
+      },
+      {
+        "threshold": 3,
+        "eligible": 17,
+        "reviewed": 17,
+        "recovered": 15
+      },
+      {
+        "threshold": 4,
+        "eligible": 13,
+        "reviewed": 13,
+        "recovered": 13
+      }
+    ],
+    "rows": [
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 12,
+        "by_strength": [
+          0,
+          1,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 15,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 15,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          4,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          0,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          6,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 25,
+        "by_strength": [
+          5,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          8,
+          1
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          9,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 24,
+        "by_strength": [
+          4,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 64,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          2,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 13,
+        "by_strength": [
+          0,
+          2,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 16,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 16,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          0,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 22,
+        "by_strength": [
+          2,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          8,
+          1
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          9,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          8,
+          10
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 23,
+        "by_strength": [
+          3,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          2,
+          6
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 12,
+        "by_strength": [
+          0,
+          4,
+          8
+        ]
+      },
+      {
+        "background_tiles": 256,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          7,
+          10
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target only",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 20,
+        "reviewed": 17,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "ON/OFF rule",
+        "budget": 40,
+        "reviewed": 17,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          6,
+          9
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 3,
+        "by_strength": [
+          0,
+          0,
+          3
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 8,
+        "by_strength": [
+          0,
+          0,
+          8
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 15,
+        "by_strength": [
+          0,
+          4,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Target minus reference",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 19,
+        "by_strength": [
+          0,
+          8,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 2,
+        "by_strength": [
+          0,
+          0,
+          2
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 7,
+        "by_strength": [
+          0,
+          0,
+          7
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 13,
+        "by_strength": [
+          0,
+          2,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          5,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 9,
+        "by_strength": [
+          0,
+          8,
+          1
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 14,
+        "by_strength": [
+          0,
+          9,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "RBF SVM",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          1,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          3,
+          7
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 18,
+        "by_strength": [
+          0,
+          7,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Boosted trees",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          1,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 5,
+        "by_strength": [
+          0,
+          0,
+          5
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 10,
+        "by_strength": [
+          0,
+          1,
+          9
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 17,
+        "by_strength": [
+          0,
+          8,
+          9
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Rule then boosting",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 21,
+        "by_strength": [
+          1,
+          9,
+          11
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 5,
+        "reviewed": 5,
+        "recovered": 0,
+        "by_strength": [
+          0,
+          0,
+          0
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 10,
+        "reviewed": 10,
+        "recovered": 4,
+        "by_strength": [
+          0,
+          0,
+          4
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 20,
+        "reviewed": 20,
+        "recovered": 7,
+        "by_strength": [
+          0,
+          1,
+          6
+        ]
+      },
+      {
+        "background_tiles": 988,
+        "method": "Logistic without OFF",
+        "budget": 40,
+        "reviewed": 40,
+        "recovered": 11,
+        "by_strength": [
+          0,
+          4,
+          7
+        ]
+      }
+    ],
+    "injection_ledger": [
+      {
+        "tile": 576,
+        "tile_mhz": 804.29568,
+        "amplitude": 1.5,
+        "at_bin": 193.9461435385394,
+        "sweep_bins": -14.896384572422825,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.445338498393102,
+          "reference_max": 1.3045188840892523,
+          "target_min": 4.1074813459239765,
+          "target_spread": 0.7702568196357037,
+          "contrast": 6.185845511717462
+        },
+        "rank": {
+          "Target only": 128,
+          "ON/OFF rule": 12,
+          "Target minus reference": 21,
+          "Logistic": 42,
+          "RBF SVM": 4,
+          "Boosted trees": 12,
+          "Rule then boosting": 12,
+          "Logistic without OFF": 33
+        }
+      },
+      {
+        "tile": 463,
+        "tile_mhz": 804.237824,
+        "amplitude": 3.0,
+        "at_bin": 120.16446727859962,
+        "sweep_bins": -18.007716461049725,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 16.43211797882439,
+          "reference_max": 1.885445090771397,
+          "target_min": 8.578413302376863,
+          "target_spread": 0.9406516305357854,
+          "contrast": 13.166431286727017
+        },
+        "rank": {
+          "Target only": 55,
+          "ON/OFF rule": 2,
+          "Target minus reference": 4,
+          "Logistic": 8,
+          "RBF SVM": 23,
+          "Boosted trees": 9,
+          "Rule then boosting": 2,
+          "Logistic without OFF": 7
+        }
+      },
+      {
+        "tile": 607,
+        "tile_mhz": 804.311552,
+        "amplitude": 3.0,
+        "at_bin": 149.91490142176124,
+        "sweep_bins": 4.579038944900741,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 13.854691865001282,
+          "reference_max": 3.2061180485248904,
+          "target_min": 3.841575089490897,
+          "target_spread": 2.940061810350115,
+          "contrast": 8.301532509892592
+        },
+        "rank": {
+          "Target only": 77,
+          "ON/OFF rule": 0,
+          "Target minus reference": 10,
+          "Logistic": 17,
+          "RBF SVM": 31,
+          "Boosted trees": 20,
+          "Rule then boosting": 23,
+          "Logistic without OFF": 73
+        }
+      },
+      {
+        "tile": 916,
+        "tile_mhz": 804.46976,
+        "amplitude": 1.5,
+        "at_bin": 96.13801928336456,
+        "sweep_bins": 12.545354639234063,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.124267749554045,
+          "reference_max": 1.8073660195912702,
+          "target_min": 2.867256005552896,
+          "target_spread": 2.1284219035502723,
+          "contrast": 4.993817975748438
+        },
+        "rank": {
+          "Target only": 134,
+          "ON/OFF rule": 0,
+          "Target minus reference": 25,
+          "Logistic": 46,
+          "RBF SVM": 8,
+          "Boosted trees": 16,
+          "Rule then boosting": 20,
+          "Logistic without OFF": 284
+        }
+      },
+      {
+        "tile": 1017,
+        "tile_mhz": 804.521472,
+        "amplitude": 3.0,
+        "at_bin": 116.61711883888778,
+        "sweep_bins": -9.560583201009639,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 17.55265638447285,
+          "reference_max": 17.1423632683331,
+          "target_min": 6.805498786365015,
+          "target_spread": 2.673629523476494,
+          "contrast": -12.13878775808255
+        },
+        "rank": {
+          "Target only": 44,
+          "ON/OFF rule": 0,
+          "Target minus reference": 1014,
+          "Logistic": 1000,
+          "RBF SVM": 718,
+          "Boosted trees": 338,
+          "Rule then boosting": 338,
+          "Logistic without OFF": 21
+        }
+      },
+      {
+        "tile": 705,
+        "tile_mhz": 804.361728,
+        "amplitude": 3.0,
+        "at_bin": 205.56778997248517,
+        "sweep_bins": -6.323853350504075,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.199134450077013,
+          "reference_max": 2.9327291309148924,
+          "target_min": 6.126757933671003,
+          "target_spread": 0.8791867492188415,
+          "contrast": 7.119498590495102
+        },
+        "rank": {
+          "Target only": 94,
+          "ON/OFF rule": 8,
+          "Target minus reference": 14,
+          "Logistic": 18,
+          "RBF SVM": 12,
+          "Boosted trees": 18,
+          "Rule then boosting": 8,
+          "Logistic without OFF": 9
+        }
+      },
+      {
+        "tile": 5,
+        "tile_mhz": 804.003328,
+        "amplitude": 1.5,
+        "at_bin": 141.46583020779394,
+        "sweep_bins": 18.817256076567816,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.344620253642399,
+          "reference_max": 1.985476130494749,
+          "target_min": 3.234690729586563,
+          "target_spread": 0.7941729699990703,
+          "contrast": 3.905674718410239
+        },
+        "rank": {
+          "Target only": 146,
+          "ON/OFF rule": 15,
+          "Target minus reference": 34,
+          "Logistic": 44,
+          "RBF SVM": 5,
+          "Boosted trees": 21,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 68
+        }
+      },
+      {
+        "tile": 924,
+        "tile_mhz": 804.473856,
+        "amplitude": 1.5,
+        "at_bin": 198.52758069897004,
+        "sweep_bins": 13.21894274028741,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.9548191878103545,
+          "reference_max": 5.702269757427847,
+          "target_min": 3.4597260760904014,
+          "target_spread": 0.967234313664465,
+          "contrast": -1.9218017505181333
+        },
+        "rank": {
+          "Target only": 137,
+          "ON/OFF rule": 0,
+          "Target minus reference": 949,
+          "Logistic": 896,
+          "RBF SVM": 704,
+          "Boosted trees": 253,
+          "Rule then boosting": 253,
+          "Logistic without OFF": 67
+        }
+      },
+      {
+        "tile": 600,
+        "tile_mhz": 804.307968,
+        "amplitude": 0.75,
+        "at_bin": 92.91233323115081,
+        "sweep_bins": 7.396542028376551,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.213340289600907,
+          "reference_max": 1.5673087333736668,
+          "target_min": 1.2894931059104078,
+          "target_spread": 1.158330420845128,
+          "contrast": 1.4986819322512939
+        },
+        "rank": {
+          "Target only": 437,
+          "ON/OFF rule": 0,
+          "Target minus reference": 351,
+          "Logistic": 373,
+          "RBF SVM": 211,
+          "Boosted trees": 676,
+          "Rule then boosting": 676,
+          "Logistic without OFF": 810
+        }
+      },
+      {
+        "tile": 871,
+        "tile_mhz": 804.44672,
+        "amplitude": 0.75,
+        "at_bin": 153.78957658896275,
+        "sweep_bins": -10.817810531882015,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.695311090818663,
+          "reference_max": 2.858465067527951,
+          "target_min": 0.791818408727429,
+          "target_spread": 1.7157647078173714,
+          "contrast": -0.2556956378005495
+        },
+        "rank": {
+          "Target only": 250,
+          "ON/OFF rule": 0,
+          "Target minus reference": 822,
+          "Logistic": 846,
+          "RBF SVM": 443,
+          "Boosted trees": 282,
+          "Rule then boosting": 282,
+          "Logistic without OFF": 906
+        }
+      },
+      {
+        "tile": 550,
+        "tile_mhz": 804.282368,
+        "amplitude": 3.0,
+        "at_bin": 177.97326184800846,
+        "sweep_bins": 10.553199014345445,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.152115124633642,
+          "reference_max": 3.0920218065089102,
+          "target_min": 3.3349770272377204,
+          "target_spread": 3.152354824682369,
+          "contrast": 6.796576257649305
+        },
+        "rank": {
+          "Target only": 95,
+          "ON/OFF rule": 0,
+          "Target minus reference": 16,
+          "Logistic": 27,
+          "RBF SVM": 30,
+          "Boosted trees": 19,
+          "Rule then boosting": 22,
+          "Logistic without OFF": 120
+        }
+      },
+      {
+        "tile": 418,
+        "tile_mhz": 804.214784,
+        "amplitude": 1.5,
+        "at_bin": 199.7658186920348,
+        "sweep_bins": 12.966055555451803,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.960969191088664,
+          "reference_max": 1.4831576369334414,
+          "target_min": 2.5786189986615162,
+          "target_spread": 1.171799824909765,
+          "contrast": 4.3920648082861495
+        },
+        "rank": {
+          "Target only": 155,
+          "ON/OFF rule": 0,
+          "Target minus reference": 31,
+          "Logistic": 54,
+          "RBF SVM": 6,
+          "Boosted trees": 15,
+          "Rule then boosting": 19,
+          "Logistic without OFF": 143
+        }
+      },
+      {
+        "tile": 673,
+        "tile_mhz": 804.345344,
+        "amplitude": 3.0,
+        "at_bin": 185.37414819978656,
+        "sweep_bins": 16.87376899972771,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 13.617133600000603,
+          "reference_max": 2.755362615996592,
+          "target_min": 4.569575817546017,
+          "target_spread": 2.563889300335801,
+          "contrast": 8.844705555818612
+        },
+        "rank": {
+          "Target only": 80,
+          "ON/OFF rule": 6,
+          "Target minus reference": 8,
+          "Logistic": 19,
+          "RBF SVM": 29,
+          "Boosted trees": 3,
+          "Rule then boosting": 6,
+          "Logistic without OFF": 54
+        }
+      },
+      {
+        "tile": 593,
+        "tile_mhz": 804.304384,
+        "amplitude": 3.0,
+        "at_bin": 64.94923777840931,
+        "sweep_bins": 7.027710746865388,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 13.87541867292515,
+          "reference_max": 1.0995018793446976,
+          "target_min": 4.492453377162996,
+          "target_spread": 2.5754838310348775,
+          "contrast": 11.971025554882669
+        },
+        "rank": {
+          "Target only": 76,
+          "ON/OFF rule": 5,
+          "Target minus reference": 6,
+          "Logistic": 29,
+          "RBF SVM": 26,
+          "Boosted trees": 2,
+          "Rule then boosting": 5,
+          "Logistic without OFF": 46
+        }
+      },
+      {
+        "tile": 307,
+        "tile_mhz": 804.157952,
+        "amplitude": 0.75,
+        "at_bin": 134.92664279084022,
+        "sweep_bins": 14.665959931460378,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.464332665173812,
+          "reference_max": 1.436508877442856,
+          "target_min": 1.5040387803434365,
+          "target_spread": 1.0986787287682,
+          "contrast": 1.9762263039190517
+        },
+        "rank": {
+          "Target only": 308,
+          "ON/OFF rule": 0,
+          "Target minus reference": 231,
+          "Logistic": 200,
+          "RBF SVM": 120,
+          "Boosted trees": 705,
+          "Rule then boosting": 705,
+          "Logistic without OFF": 677
+        }
+      },
+      {
+        "tile": 834,
+        "tile_mhz": 804.427776,
+        "amplitude": 0.75,
+        "at_bin": 117.26064469034792,
+        "sweep_bins": 19.418112395770407,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.312856681682945,
+          "reference_max": 2.4017516974516475,
+          "target_min": 1.1080297758876476,
+          "target_spread": 1.7788814544014382,
+          "contrast": 0.15290071453189746
+        },
+        "rank": {
+          "Target only": 378,
+          "ON/OFF rule": 0,
+          "Target minus reference": 748,
+          "Logistic": 797,
+          "RBF SVM": 445,
+          "Boosted trees": 1016,
+          "Rule then boosting": 1016,
+          "Logistic without OFF": 987
+        }
+      },
+      {
+        "tile": 649,
+        "tile_mhz": 804.3330559999999,
+        "amplitude": 0.75,
+        "at_bin": 178.8543023201512,
+        "sweep_bins": 7.925454514923487,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.155406110979151,
+          "reference_max": 1.810353624911702,
+          "target_min": 1.3716870116560633,
+          "target_spread": 1.0703560285503448,
+          "contrast": 1.0197816529655936
+        },
+        "rank": {
+          "Target only": 479,
+          "ON/OFF rule": 0,
+          "Target minus reference": 501,
+          "Logistic": 534,
+          "RBF SVM": 263,
+          "Boosted trees": 969,
+          "Rule then boosting": 969,
+          "Logistic without OFF": 770
+        }
+      },
+      {
+        "tile": 397,
+        "tile_mhz": 804.204032,
+        "amplitude": 1.5,
+        "at_bin": 88.33263199100995,
+        "sweep_bins": 0.4431358289653282,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 6.090539660326068,
+          "reference_max": 1.5064717274598396,
+          "target_min": 2.0398128024199917,
+          "target_spread": 1.351306990698616,
+          "contrast": 3.4812540881995715
+        },
+        "rank": {
+          "Target only": 178,
+          "ON/OFF rule": 0,
+          "Target minus reference": 43,
+          "Logistic": 62,
+          "RBF SVM": 19,
+          "Boosted trees": 26,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 348
+        }
+      },
+      {
+        "tile": 216,
+        "tile_mhz": 804.11136,
+        "amplitude": 3.0,
+        "at_bin": 168.40003246285215,
+        "sweep_bins": -18.2115112367694,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 14.594468560677313,
+          "reference_max": 2.533707677739683,
+          "target_min": 7.593496429601639,
+          "target_spread": 0.6474643893348,
+          "contrast": 10.20595813130483
+        },
+        "rank": {
+          "Target only": 70,
+          "ON/OFF rule": 4,
+          "Target minus reference": 7,
+          "Logistic": 7,
+          "RBF SVM": 18,
+          "Boosted trees": 13,
+          "Rule then boosting": 4,
+          "Logistic without OFF": 6
+        }
+      },
+      {
+        "tile": 202,
+        "tile_mhz": 804.104192,
+        "amplitude": 1.5,
+        "at_bin": 174.74330589503532,
+        "sweep_bins": -2.103823357080177,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 10.092760960085009,
+          "reference_max": 1.861985458444057,
+          "target_min": 4.948257884007631,
+          "target_spread": 0.7924453921573211,
+          "contrast": 6.867707543105475
+        },
+        "rank": {
+          "Target only": 111,
+          "ON/OFF rule": 10,
+          "Target minus reference": 15,
+          "Logistic": 31,
+          "RBF SVM": 3,
+          "Boosted trees": 10,
+          "Rule then boosting": 10,
+          "Logistic without OFF": 19
+        }
+      },
+      {
+        "tile": 898,
+        "tile_mhz": 804.460544,
+        "amplitude": 0.75,
+        "at_bin": 59.95528388624748,
+        "sweep_bins": -4.3851721639932855,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.841090797200152,
+          "reference_max": 1.656755525511604,
+          "target_min": 0.7052541972403795,
+          "target_spread": 1.700471246210563,
+          "contrast": 1.9715060512935785
+        },
+        "rank": {
+          "Target only": 227,
+          "ON/OFF rule": 0,
+          "Target minus reference": 233,
+          "Logistic": 154,
+          "RBF SVM": 80,
+          "Boosted trees": 144,
+          "Rule then boosting": 144,
+          "Logistic without OFF": 871
+        }
+      },
+      {
+        "tile": 378,
+        "tile_mhz": 804.194304,
+        "amplitude": 1.5,
+        "at_bin": 74.49306598286947,
+        "sweep_bins": -20.336709073079856,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.211611198746088,
+          "reference_max": 2.1872653059792952,
+          "target_min": 3.2535375931283026,
+          "target_spread": 1.062986768727692,
+          "contrast": 4.4231565591572615
+        },
+        "rank": {
+          "Target only": 133,
+          "ON/OFF rule": 14,
+          "Target minus reference": 30,
+          "Logistic": 41,
+          "RBF SVM": 2,
+          "Boosted trees": 8,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 70
+        }
+      },
+      {
+        "tile": 608,
+        "tile_mhz": 804.312064,
+        "amplitude": 0.75,
+        "at_bin": 107.67997268393877,
+        "sweep_bins": 17.119908407802406,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.317831297800533,
+          "reference_max": 0.7997320442335838,
+          "target_min": 1.4486948312068404,
+          "target_spread": 0.8241754650684973,
+          "contrast": 2.9326547647470447
+        },
+        "rank": {
+          "Target only": 376,
+          "ON/OFF rule": 0,
+          "Target minus reference": 72,
+          "Logistic": 187,
+          "RBF SVM": 303,
+          "Boosted trees": 299,
+          "Rule then boosting": 299,
+          "Logistic without OFF": 544
+        }
+      },
+      {
+        "tile": 887,
+        "tile_mhz": 804.454912,
+        "amplitude": 3.0,
+        "at_bin": 191.45294657303657,
+        "sweep_bins": -3.757908067764909,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 17.29642000879361,
+          "reference_max": 1.8046880504539409,
+          "target_min": 7.310007870622549,
+          "target_spread": 1.926062411187174,
+          "contrast": 14.17060861359496
+        },
+        "rank": {
+          "Target only": 49,
+          "ON/OFF rule": 1,
+          "Target minus reference": 3,
+          "Logistic": 11,
+          "RBF SVM": 33,
+          "Boosted trees": 5,
+          "Rule then boosting": 1,
+          "Logistic without OFF": 11
+        }
+      },
+      {
+        "tile": 823,
+        "tile_mhz": 804.422144,
+        "amplitude": 3.0,
+        "at_bin": 144.50750054059813,
+        "sweep_bins": -0.23741155664962577,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 15.238138455446968,
+          "reference_max": 1.6304663046762833,
+          "target_min": 6.74248014617348,
+          "target_spread": 1.483660706864147,
+          "contrast": 12.41408797571857
+        },
+        "rank": {
+          "Target only": 65,
+          "ON/OFF rule": 3,
+          "Target minus reference": 5,
+          "Logistic": 15,
+          "RBF SVM": 16,
+          "Boosted trees": 4,
+          "Rule then boosting": 3,
+          "Logistic without OFF": 10
+        }
+      },
+      {
+        "tile": 1,
+        "tile_mhz": 804.00128,
+        "amplitude": 1.5,
+        "at_bin": 188.70051388469295,
+        "sweep_bins": -1.6639121827145829,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 9.350779698731422,
+          "reference_max": 1.5674694157868676,
+          "target_min": 4.2385585309568015,
+          "target_spread": 0.857823551839304,
+          "contrast": 6.635843031278262
+        },
+        "rank": {
+          "Target only": 119,
+          "ON/OFF rule": 11,
+          "Target minus reference": 17,
+          "Logistic": 36,
+          "RBF SVM": 1,
+          "Boosted trees": 7,
+          "Rule then boosting": 11,
+          "Logistic without OFF": 25
+        }
+      },
+      {
+        "tile": 331,
+        "tile_mhz": 804.17024,
+        "amplitude": 0.75,
+        "at_bin": 195.64571065999573,
+        "sweep_bins": 15.123849131364274,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 4.446581331449222,
+          "reference_max": 3.461637205204014,
+          "target_min": 1.6443941752182796,
+          "target_spread": 1.2216997362557585,
+          "contrast": -1.5491501853348613
+        },
+        "rank": {
+          "Target only": 320,
+          "ON/OFF rule": 0,
+          "Target minus reference": 938,
+          "Logistic": 979,
+          "RBF SVM": 898,
+          "Boosted trees": 350,
+          "Rule then boosting": 350,
+          "Logistic without OFF": 766
+        }
+      },
+      {
+        "tile": 555,
+        "tile_mhz": 804.284928,
+        "amplitude": 1.5,
+        "at_bin": 117.48326939006287,
+        "sweep_bins": 2.8672944298810776,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 8.220357806300246,
+          "reference_max": 0.9199754814508084,
+          "target_min": 4.315211399111728,
+          "target_spread": 0.5063440838802652,
+          "contrast": 6.626913530709807
+        },
+        "rank": {
+          "Target only": 132,
+          "ON/OFF rule": 13,
+          "Target minus reference": 18,
+          "Logistic": 43,
+          "RBF SVM": 10,
+          "Boosted trees": 11,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 22
+        }
+      },
+      {
+        "tile": 34,
+        "tile_mhz": 804.018176,
+        "amplitude": 0.75,
+        "at_bin": 107.34373629717814,
+        "sweep_bins": 1.1363667948952596,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.250801190219148,
+          "reference_max": 1.2992579478253183,
+          "target_min": 2.092867640256647,
+          "target_spread": 0.663797904898837,
+          "contrast": 3.0004204124480234
+        },
+        "rank": {
+          "Target only": 204,
+          "ON/OFF rule": 0,
+          "Target minus reference": 68,
+          "Logistic": 70,
+          "RBF SVM": 50,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 184
+        }
+      },
+      {
+        "tile": 193,
+        "tile_mhz": 804.099584,
+        "amplitude": 1.5,
+        "at_bin": 137.87061774686725,
+        "sweep_bins": -3.52190000575316,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.8170298982002615,
+          "reference_max": 2.5678056160356446,
+          "target_min": 1.6573108234598128,
+          "target_spread": 2.3869633505995744,
+          "contrast": 1.3694601072658248
+        },
+        "rank": {
+          "Target only": 184,
+          "ON/OFF rule": 0,
+          "Target minus reference": 394,
+          "Logistic": 155,
+          "RBF SVM": 48,
+          "Boosted trees": 29,
+          "Rule then boosting": 31,
+          "Logistic without OFF": 885
+        }
+      },
+      {
+        "tile": 369,
+        "tile_mhz": 804.189696,
+        "amplitude": 3.0,
+        "at_bin": 121.5643983245628,
+        "sweep_bins": 20.752060794936263,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 12.350585871362329,
+          "reference_max": 2.1912338523756723,
+          "target_min": 5.153803424068866,
+          "target_spread": 1.4474749393071507,
+          "contrast": 8.555257507782784
+        },
+        "rank": {
+          "Target only": 92,
+          "ON/OFF rule": 7,
+          "Target minus reference": 9,
+          "Logistic": 22,
+          "RBF SVM": 9,
+          "Boosted trees": 1,
+          "Rule then boosting": 7,
+          "Logistic without OFF": 23
+        }
+      },
+      {
+        "tile": 292,
+        "tile_mhz": 804.150272,
+        "amplitude": 0.75,
+        "at_bin": 145.0655630023324,
+        "sweep_bins": -16.61265803157139,
+        "matched": false,
+        "matched_before_injection": false,
+        "features": {
+          "target": 3.622344537119741,
+          "reference_max": 1.2769558259675933,
+          "target_min": 0.8650264144092951,
+          "target_spread": 0.8697805330776144,
+          "contrast": 1.4105921675227888
+        },
+        "rank": {
+          "Target only": 956,
+          "ON/OFF rule": 0,
+          "Target minus reference": 384,
+          "Logistic": 540,
+          "RBF SVM": 872,
+          "Boosted trees": 663,
+          "Rule then boosting": 663,
+          "Logistic without OFF": 835
+        }
+      },
+      {
+        "tile": 913,
+        "tile_mhz": 804.468224,
+        "amplitude": 3.0,
+        "at_bin": 77.43895848945493,
+        "sweep_bins": -5.750257652772362,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 11.82762388860293,
+          "reference_max": 2.430951754305805,
+          "target_min": 5.74967480116318,
+          "target_spread": 1.2094106127046158,
+          "contrast": 7.617091939396583
+        },
+        "rank": {
+          "Target only": 97,
+          "ON/OFF rule": 9,
+          "Target minus reference": 13,
+          "Logistic": 23,
+          "RBF SVM": 11,
+          "Boosted trees": 6,
+          "Rule then boosting": 9,
+          "Logistic without OFF": 20
+        }
+      },
+      {
+        "tile": 336,
+        "tile_mhz": 804.1728,
+        "amplitude": 0.75,
+        "at_bin": 140.33526975551786,
+        "sweep_bins": -18.67482277569027,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.0976948056903595,
+          "reference_max": 1.7687772904000212,
+          "target_min": 1.8500452730692087,
+          "target_spread": 0.9349462555925412,
+          "contrast": 2.0340826714435125
+        },
+        "rank": {
+          "Target only": 213,
+          "ON/OFF rule": 0,
+          "Target minus reference": 220,
+          "Logistic": 95,
+          "RBF SVM": 51,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 363
+        }
+      },
+      {
+        "tile": 527,
+        "tile_mhz": 804.270592,
+        "amplitude": 0.75,
+        "at_bin": 144.32590070720317,
+        "sweep_bins": 1.526599838094608,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 5.432948966269604,
+          "reference_max": 2.045553226946809,
+          "target_min": 2.336635336094011,
+          "target_spread": 0.8553777648564205,
+          "contrast": 1.8899468476112613
+        },
+        "rank": {
+          "Target only": 196,
+          "ON/OFF rule": 0,
+          "Target minus reference": 247,
+          "Logistic": 84,
+          "RBF SVM": 38,
+          "Boosted trees": 34,
+          "Rule then boosting": 36,
+          "Logistic without OFF": 241
+        }
+      },
+      {
+        "tile": 30,
+        "tile_mhz": 804.016128,
+        "amplitude": 1.5,
+        "at_bin": 161.0012447994821,
+        "sweep_bins": 21.89027775354353,
+        "matched": true,
+        "matched_before_injection": false,
+        "features": {
+          "target": 7.780463602183908,
+          "reference_max": 0.9156614731972511,
+          "target_min": 2.930443324959881,
+          "target_spread": 1.1112236744911101,
+          "contrast": 6.194491408072902
+        },
+        "rank": {
+          "Target only": 141,
+          "ON/OFF rule": 0,
+          "Target minus reference": 20,
+          "Logistic": 52,
+          "RBF SVM": 7,
+          "Boosted trees": 14,
+          "Rule then boosting": 18,
+          "Logistic without OFF": 90
+        }
+      }
+    ]
+  }
+]

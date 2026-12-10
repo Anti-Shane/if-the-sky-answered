@@ -1,0 +1,2776 @@
+{
+  "draws": [
+    {
+      "seed_offset": 0,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 10
+        },
+        "100/10": {
+          "Target only": 9,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 29,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 19
+        },
+        "100/20": {
+          "Target only": 31,
+          "ON/OFF rule": 48,
+          "Target minus reference": 55,
+          "Logistic": 56,
+          "RBF SVM": 56,
+          "Boosted trees": 57,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 35
+        },
+        "100/40": {
+          "Target only": 64,
+          "ON/OFF rule": 48,
+          "Target minus reference": 69,
+          "Logistic": 73,
+          "RBF SVM": 75,
+          "Boosted trees": 72,
+          "Rule then boosting": 72,
+          "Logistic without OFF": 58
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 12,
+          "Logistic": 10,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 5
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 29,
+          "Target minus reference": 26,
+          "Logistic": 23,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 13
+        },
+        "292/20": {
+          "Target only": 8,
+          "ON/OFF rule": 48,
+          "Target minus reference": 52,
+          "Logistic": 48,
+          "RBF SVM": 54,
+          "Boosted trees": 56,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 23
+        },
+        "292/40": {
+          "Target only": 33,
+          "ON/OFF rule": 48,
+          "Target minus reference": 62,
+          "Logistic": 66,
+          "RBF SVM": 70,
+          "Boosted trees": 67,
+          "Rule then boosting": 67,
+          "Logistic without OFF": 37
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 4,
+          "Logistic": 1,
+          "RBF SVM": 15,
+          "Boosted trees": 14,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 11,
+          "RBF SVM": 29,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 48,
+          "Target minus reference": 40,
+          "Logistic": 30,
+          "RBF SVM": 46,
+          "Boosted trees": 53,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 10
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 48,
+          "Target minus reference": 57,
+          "Logistic": 53,
+          "RBF SVM": 63,
+          "Boosted trees": 62,
+          "Rule then boosting": 63,
+          "Logistic without OFF": 19
+        }
+      },
+      "matched_length": 49,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 59,
+        "Target minus reference": 38,
+        "Logistic": 37,
+        "RBF SVM": 52,
+        "Boosted trees": 58,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 24
+      }
+    },
+    {
+      "seed_offset": 1,
+      "cells": {
+        "100/5": {
+          "Target only": 2,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 15,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 9
+        },
+        "100/10": {
+          "Target only": 11,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 30,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 17
+        },
+        "100/20": {
+          "Target only": 31,
+          "ON/OFF rule": 43,
+          "Target minus reference": 57,
+          "Logistic": 56,
+          "RBF SVM": 60,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 37
+        },
+        "100/40": {
+          "Target only": 67,
+          "ON/OFF rule": 43,
+          "Target minus reference": 70,
+          "Logistic": 71,
+          "RBF SVM": 74,
+          "Boosted trees": 72,
+          "Rule then boosting": 72,
+          "Logistic without OFF": 62
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 11,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 5
+        },
+        "292/10": {
+          "Target only": 2,
+          "ON/OFF rule": 29,
+          "Target minus reference": 25,
+          "Logistic": 25,
+          "RBF SVM": 30,
+          "Boosted trees": 29,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 11
+        },
+        "292/20": {
+          "Target only": 6,
+          "ON/OFF rule": 43,
+          "Target minus reference": 51,
+          "Logistic": 47,
+          "RBF SVM": 58,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 21
+        },
+        "292/40": {
+          "Target only": 31,
+          "ON/OFF rule": 43,
+          "Target minus reference": 68,
+          "Logistic": 69,
+          "RBF SVM": 74,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 39
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 13,
+          "RBF SVM": 28,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 1,
+          "ON/OFF rule": 43,
+          "Target minus reference": 38,
+          "Logistic": 31,
+          "RBF SVM": 53,
+          "Boosted trees": 56,
+          "Rule then boosting": 54,
+          "Logistic without OFF": 8
+        },
+        "1024/40": {
+          "Target only": 2,
+          "ON/OFF rule": 43,
+          "Target minus reference": 61,
+          "Logistic": 60,
+          "RBF SVM": 69,
+          "Boosted trees": 69,
+          "Rule then boosting": 69,
+          "Logistic without OFF": 19
+        }
+      },
+      "matched_length": 47,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 38,
+        "Logistic": 41,
+        "RBF SVM": 59,
+        "Boosted trees": 58,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 24
+      }
+    },
+    {
+      "seed_offset": 2,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 12,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 12,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 26,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 19
+        },
+        "100/20": {
+          "Target only": 34,
+          "ON/OFF rule": 41,
+          "Target minus reference": 55,
+          "Logistic": 51,
+          "RBF SVM": 57,
+          "Boosted trees": 57,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 36
+        },
+        "100/40": {
+          "Target only": 64,
+          "ON/OFF rule": 41,
+          "Target minus reference": 66,
+          "Logistic": 68,
+          "RBF SVM": 71,
+          "Boosted trees": 69,
+          "Rule then boosting": 69,
+          "Logistic without OFF": 57
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 6
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 30,
+          "Target minus reference": 27,
+          "Logistic": 24,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 6,
+          "ON/OFF rule": 41,
+          "Target minus reference": 51,
+          "Logistic": 47,
+          "RBF SVM": 55,
+          "Boosted trees": 53,
+          "Rule then boosting": 53,
+          "Logistic without OFF": 18
+        },
+        "292/40": {
+          "Target only": 34,
+          "ON/OFF rule": 41,
+          "Target minus reference": 61,
+          "Logistic": 62,
+          "RBF SVM": 67,
+          "Boosted trees": 63,
+          "Rule then boosting": 63,
+          "Logistic without OFF": 36
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 3,
+          "Logistic": 4,
+          "RBF SVM": 14,
+          "Boosted trees": 15,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 11,
+          "RBF SVM": 28,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 41,
+          "Target minus reference": 36,
+          "Logistic": 28,
+          "RBF SVM": 49,
+          "Boosted trees": 49,
+          "Rule then boosting": 49,
+          "Logistic without OFF": 6
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 41,
+          "Target minus reference": 57,
+          "Logistic": 51,
+          "RBF SVM": 62,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 12
+        }
+      },
+      "matched_length": 41,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 38,
+        "Logistic": 42,
+        "RBF SVM": 58,
+        "Boosted trees": 57,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 19
+      }
+    },
+    {
+      "seed_offset": 3,
+      "cells": {
+        "100/5": {
+          "Target only": 4,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 13,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 10
+        },
+        "100/10": {
+          "Target only": 7,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 27,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 14
+        },
+        "100/20": {
+          "Target only": 27,
+          "ON/OFF rule": 34,
+          "Target minus reference": 54,
+          "Logistic": 51,
+          "RBF SVM": 57,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 30
+        },
+        "100/40": {
+          "Target only": 64,
+          "ON/OFF rule": 34,
+          "Target minus reference": 68,
+          "Logistic": 69,
+          "RBF SVM": 70,
+          "Boosted trees": 72,
+          "Rule then boosting": 72,
+          "Logistic without OFF": 57
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 9,
+          "Logistic": 6,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 30,
+          "Target minus reference": 23,
+          "Logistic": 20,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 4,
+          "ON/OFF rule": 34,
+          "Target minus reference": 48,
+          "Logistic": 44,
+          "RBF SVM": 53,
+          "Boosted trees": 54,
+          "Rule then boosting": 54,
+          "Logistic without OFF": 15
+        },
+        "292/40": {
+          "Target only": 28,
+          "ON/OFF rule": 34,
+          "Target minus reference": 63,
+          "Logistic": 62,
+          "RBF SVM": 68,
+          "Boosted trees": 66,
+          "Rule then boosting": 66,
+          "Logistic without OFF": 30
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 3,
+          "RBF SVM": 14,
+          "Boosted trees": 13,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 9,
+          "RBF SVM": 26,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 3
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 34,
+          "Target minus reference": 37,
+          "Logistic": 26,
+          "RBF SVM": 45,
+          "Boosted trees": 49,
+          "Rule then boosting": 49,
+          "Logistic without OFF": 5
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 34,
+          "Target minus reference": 55,
+          "Logistic": 47,
+          "RBF SVM": 60,
+          "Boosted trees": 59,
+          "Rule then boosting": 60,
+          "Logistic without OFF": 14
+        }
+      },
+      "matched_length": 37,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 53,
+        "Target minus reference": 37,
+        "Logistic": 36,
+        "RBF SVM": 55,
+        "Boosted trees": 55,
+        "Rule then boosting": 54,
+        "Logistic without OFF": 19
+      }
+    },
+    {
+      "seed_offset": 4,
+      "cells": {
+        "100/5": {
+          "Target only": 2,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 10,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 28,
+          "RBF SVM": 28,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 17
+        },
+        "100/20": {
+          "Target only": 29,
+          "ON/OFF rule": 41,
+          "Target minus reference": 55,
+          "Logistic": 54,
+          "RBF SVM": 57,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 33
+        },
+        "100/40": {
+          "Target only": 69,
+          "ON/OFF rule": 41,
+          "Target minus reference": 72,
+          "Logistic": 72,
+          "RBF SVM": 75,
+          "Boosted trees": 75,
+          "Rule then boosting": 75,
+          "Logistic without OFF": 60
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 12,
+          "Logistic": 10,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 30,
+          "Target minus reference": 25,
+          "Logistic": 23,
+          "RBF SVM": 28,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 12
+        },
+        "292/20": {
+          "Target only": 4,
+          "ON/OFF rule": 41,
+          "Target minus reference": 50,
+          "Logistic": 44,
+          "RBF SVM": 54,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 17
+        },
+        "292/40": {
+          "Target only": 27,
+          "ON/OFF rule": 41,
+          "Target minus reference": 65,
+          "Logistic": 66,
+          "RBF SVM": 69,
+          "Boosted trees": 71,
+          "Rule then boosting": 71,
+          "Logistic without OFF": 31
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 3,
+          "RBF SVM": 14,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 14,
+          "RBF SVM": 26,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 3
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 41,
+          "Target minus reference": 36,
+          "Logistic": 31,
+          "RBF SVM": 45,
+          "Boosted trees": 53,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 10
+        },
+        "1024/40": {
+          "Target only": 2,
+          "ON/OFF rule": 41,
+          "Target minus reference": 58,
+          "Logistic": 55,
+          "RBF SVM": 65,
+          "Boosted trees": 66,
+          "Rule then boosting": 65,
+          "Logistic without OFF": 15
+        }
+      },
+      "matched_length": 43,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 57,
+        "Target minus reference": 39,
+        "Logistic": 39,
+        "RBF SVM": 57,
+        "Boosted trees": 56,
+        "Rule then boosting": 57,
+        "Logistic without OFF": 23
+      }
+    },
+    {
+      "seed_offset": 5,
+      "cells": {
+        "100/5": {
+          "Target only": 2,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 14,
+          "RBF SVM": 13,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 5
+        },
+        "100/10": {
+          "Target only": 10,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 29,
+          "RBF SVM": 28,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 14
+        },
+        "100/20": {
+          "Target only": 33,
+          "ON/OFF rule": 46,
+          "Target minus reference": 55,
+          "Logistic": 54,
+          "RBF SVM": 56,
+          "Boosted trees": 55,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 35
+        },
+        "100/40": {
+          "Target only": 68,
+          "ON/OFF rule": 46,
+          "Target minus reference": 71,
+          "Logistic": 73,
+          "RBF SVM": 74,
+          "Boosted trees": 72,
+          "Rule then boosting": 72,
+          "Logistic without OFF": 60
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 9,
+          "Logistic": 10,
+          "RBF SVM": 13,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 24,
+          "Logistic": 22,
+          "RBF SVM": 27,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 6
+        },
+        "292/20": {
+          "Target only": 6,
+          "ON/OFF rule": 46,
+          "Target minus reference": 48,
+          "Logistic": 45,
+          "RBF SVM": 50,
+          "Boosted trees": 53,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 18
+        },
+        "292/40": {
+          "Target only": 26,
+          "ON/OFF rule": 46,
+          "Target minus reference": 66,
+          "Logistic": 63,
+          "RBF SVM": 69,
+          "Boosted trees": 69,
+          "Rule then boosting": 69,
+          "Logistic without OFF": 35
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 12,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 14,
+          "RBF SVM": 25,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 5
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 46,
+          "Target minus reference": 38,
+          "Logistic": 33,
+          "RBF SVM": 44,
+          "Boosted trees": 51,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 10
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 46,
+          "Target minus reference": 57,
+          "Logistic": 54,
+          "RBF SVM": 63,
+          "Boosted trees": 62,
+          "Rule then boosting": 62,
+          "Logistic without OFF": 15
+        }
+      },
+      "matched_length": 47,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 59,
+        "Target minus reference": 38,
+        "Logistic": 40,
+        "RBF SVM": 52,
+        "Boosted trees": 58,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 28
+      }
+    },
+    {
+      "seed_offset": 6,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 14,
+          "Target minus reference": 12,
+          "Logistic": 13,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 10
+        },
+        "100/10": {
+          "Target only": 11,
+          "ON/OFF rule": 29,
+          "Target minus reference": 27,
+          "Logistic": 27,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 18
+        },
+        "100/20": {
+          "Target only": 37,
+          "ON/OFF rule": 43,
+          "Target minus reference": 57,
+          "Logistic": 56,
+          "RBF SVM": 59,
+          "Boosted trees": 58,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 37
+        },
+        "100/40": {
+          "Target only": 70,
+          "ON/OFF rule": 43,
+          "Target minus reference": 73,
+          "Logistic": 72,
+          "RBF SVM": 75,
+          "Boosted trees": 73,
+          "Rule then boosting": 73,
+          "Logistic without OFF": 65
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 8,
+          "Logistic": 8,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 5
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 29,
+          "Target minus reference": 23,
+          "Logistic": 22,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 9,
+          "ON/OFF rule": 43,
+          "Target minus reference": 49,
+          "Logistic": 47,
+          "RBF SVM": 57,
+          "Boosted trees": 56,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 17
+        },
+        "292/40": {
+          "Target only": 35,
+          "ON/OFF rule": 43,
+          "Target minus reference": 69,
+          "Logistic": 67,
+          "RBF SVM": 73,
+          "Boosted trees": 67,
+          "Rule then boosting": 67,
+          "Logistic without OFF": 35
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 14,
+          "Boosted trees": 15,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 16,
+          "RBF SVM": 28,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 5
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 43,
+          "Target minus reference": 37,
+          "Logistic": 35,
+          "RBF SVM": 52,
+          "Boosted trees": 55,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 10
+        },
+        "1024/40": {
+          "Target only": 5,
+          "ON/OFF rule": 43,
+          "Target minus reference": 60,
+          "Logistic": 58,
+          "RBF SVM": 67,
+          "Boosted trees": 66,
+          "Rule then boosting": 65,
+          "Logistic without OFF": 16
+        }
+      },
+      "matched_length": 46,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 57,
+        "Target minus reference": 38,
+        "Logistic": 43,
+        "RBF SVM": 58,
+        "Boosted trees": 58,
+        "Rule then boosting": 57,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 7,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 7,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 29,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 13
+        },
+        "100/20": {
+          "Target only": 27,
+          "ON/OFF rule": 39,
+          "Target minus reference": 58,
+          "Logistic": 54,
+          "RBF SVM": 58,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 33
+        },
+        "100/40": {
+          "Target only": 67,
+          "ON/OFF rule": 39,
+          "Target minus reference": 70,
+          "Logistic": 71,
+          "RBF SVM": 78,
+          "Boosted trees": 76,
+          "Rule then boosting": 76,
+          "Logistic without OFF": 58
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 12,
+          "Logistic": 12,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 6
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 30,
+          "Target minus reference": 27,
+          "Logistic": 26,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 9
+        },
+        "292/20": {
+          "Target only": 7,
+          "ON/OFF rule": 39,
+          "Target minus reference": 53,
+          "Logistic": 51,
+          "RBF SVM": 58,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 19
+        },
+        "292/40": {
+          "Target only": 30,
+          "ON/OFF rule": 39,
+          "Target minus reference": 64,
+          "Logistic": 66,
+          "RBF SVM": 71,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 38
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 5,
+          "RBF SVM": 15,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 16,
+          "RBF SVM": 29,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 5
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 39,
+          "Target minus reference": 40,
+          "Logistic": 35,
+          "RBF SVM": 50,
+          "Boosted trees": 54,
+          "Rule then boosting": 53,
+          "Logistic without OFF": 8
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 39,
+          "Target minus reference": 60,
+          "Logistic": 53,
+          "RBF SVM": 62,
+          "Boosted trees": 62,
+          "Rule then boosting": 62,
+          "Logistic without OFF": 18
+        }
+      },
+      "matched_length": 42,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 57,
+        "Target minus reference": 39,
+        "Logistic": 45,
+        "RBF SVM": 53,
+        "Boosted trees": 57,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 25
+      }
+    },
+    {
+      "seed_offset": 8,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 14,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 4
+        },
+        "100/10": {
+          "Target only": 6,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 28,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 11
+        },
+        "100/20": {
+          "Target only": 32,
+          "ON/OFF rule": 40,
+          "Target minus reference": 54,
+          "Logistic": 55,
+          "RBF SVM": 56,
+          "Boosted trees": 56,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 33
+        },
+        "100/40": {
+          "Target only": 64,
+          "ON/OFF rule": 40,
+          "Target minus reference": 65,
+          "Logistic": 67,
+          "RBF SVM": 65,
+          "Boosted trees": 66,
+          "Rule then boosting": 66,
+          "Logistic without OFF": 57
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 12,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 3
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 30,
+          "Target minus reference": 27,
+          "Logistic": 25,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 5
+        },
+        "292/20": {
+          "Target only": 4,
+          "ON/OFF rule": 40,
+          "Target minus reference": 53,
+          "Logistic": 50,
+          "RBF SVM": 55,
+          "Boosted trees": 56,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 9
+        },
+        "292/40": {
+          "Target only": 30,
+          "ON/OFF rule": 40,
+          "Target minus reference": 61,
+          "Logistic": 62,
+          "RBF SVM": 64,
+          "Boosted trees": 62,
+          "Rule then boosting": 62,
+          "Logistic without OFF": 27
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 3,
+          "Logistic": 2,
+          "RBF SVM": 14,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 10,
+          "RBF SVM": 25,
+          "Boosted trees": 26,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 3
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 40,
+          "Target minus reference": 39,
+          "Logistic": 33,
+          "RBF SVM": 48,
+          "Boosted trees": 53,
+          "Rule then boosting": 50,
+          "Logistic without OFF": 6
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 40,
+          "Target minus reference": 56,
+          "Logistic": 51,
+          "RBF SVM": 60,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 7
+        }
+      },
+      "matched_length": 40,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 56,
+        "Target minus reference": 38,
+        "Logistic": 41,
+        "RBF SVM": 57,
+        "Boosted trees": 57,
+        "Rule then boosting": 57,
+        "Logistic without OFF": 25
+      }
+    },
+    {
+      "seed_offset": 9,
+      "cells": {
+        "100/5": {
+          "Target only": 4,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 15,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 9
+        },
+        "100/10": {
+          "Target only": 15,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 30,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 18
+        },
+        "100/20": {
+          "Target only": 36,
+          "ON/OFF rule": 45,
+          "Target minus reference": 59,
+          "Logistic": 60,
+          "RBF SVM": 58,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 38
+        },
+        "100/40": {
+          "Target only": 76,
+          "ON/OFF rule": 45,
+          "Target minus reference": 76,
+          "Logistic": 80,
+          "RBF SVM": 82,
+          "Boosted trees": 79,
+          "Rule then boosting": 80,
+          "Logistic without OFF": 70
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 13,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 3
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 24,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 8
+        },
+        "292/20": {
+          "Target only": 3,
+          "ON/OFF rule": 45,
+          "Target minus reference": 52,
+          "Logistic": 45,
+          "RBF SVM": 55,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 12
+        },
+        "292/40": {
+          "Target only": 29,
+          "ON/OFF rule": 45,
+          "Target minus reference": 70,
+          "Logistic": 70,
+          "RBF SVM": 78,
+          "Boosted trees": 78,
+          "Rule then boosting": 79,
+          "Logistic without OFF": 34
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 14,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 14,
+          "RBF SVM": 29,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 45,
+          "Target minus reference": 36,
+          "Logistic": 31,
+          "RBF SVM": 51,
+          "Boosted trees": 57,
+          "Rule then boosting": 53,
+          "Logistic without OFF": 7
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 45,
+          "Target minus reference": 63,
+          "Logistic": 57,
+          "RBF SVM": 70,
+          "Boosted trees": 74,
+          "Rule then boosting": 75,
+          "Logistic without OFF": 12
+        }
+      },
+      "matched_length": 48,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 59,
+        "Target minus reference": 38,
+        "Logistic": 37,
+        "RBF SVM": 56,
+        "Boosted trees": 58,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 10,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 6
+        },
+        "100/10": {
+          "Target only": 9,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 28,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 12
+        },
+        "100/20": {
+          "Target only": 29,
+          "ON/OFF rule": 39,
+          "Target minus reference": 56,
+          "Logistic": 53,
+          "RBF SVM": 58,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 32
+        },
+        "100/40": {
+          "Target only": 66,
+          "ON/OFF rule": 39,
+          "Target minus reference": 77,
+          "Logistic": 77,
+          "RBF SVM": 75,
+          "Boosted trees": 76,
+          "Rule then boosting": 76,
+          "Logistic without OFF": 61
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 12,
+          "Logistic": 9,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 1
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 30,
+          "Target minus reference": 26,
+          "Logistic": 23,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 3
+        },
+        "292/20": {
+          "Target only": 2,
+          "ON/OFF rule": 39,
+          "Target minus reference": 50,
+          "Logistic": 45,
+          "RBF SVM": 56,
+          "Boosted trees": 56,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 10
+        },
+        "292/40": {
+          "Target only": 22,
+          "ON/OFF rule": 39,
+          "Target minus reference": 65,
+          "Logistic": 70,
+          "RBF SVM": 73,
+          "Boosted trees": 72,
+          "Rule then boosting": 72,
+          "Logistic without OFF": 26
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 4,
+          "Logistic": 1,
+          "RBF SVM": 15,
+          "Boosted trees": 12,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 10,
+          "RBF SVM": 29,
+          "Boosted trees": 27,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 2
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 39,
+          "Target minus reference": 35,
+          "Logistic": 28,
+          "RBF SVM": 51,
+          "Boosted trees": 50,
+          "Rule then boosting": 49,
+          "Logistic without OFF": 3
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 39,
+          "Target minus reference": 60,
+          "Logistic": 55,
+          "RBF SVM": 68,
+          "Boosted trees": 65,
+          "Rule then boosting": 65,
+          "Logistic without OFF": 10
+        }
+      },
+      "matched_length": 41,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 39,
+        "Logistic": 38,
+        "RBF SVM": 59,
+        "Boosted trees": 57,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 21
+      }
+    },
+    {
+      "seed_offset": 11,
+      "cells": {
+        "100/5": {
+          "Target only": 4,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 15,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 9
+        },
+        "100/10": {
+          "Target only": 13,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 30,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 19
+        },
+        "100/20": {
+          "Target only": 35,
+          "ON/OFF rule": 43,
+          "Target minus reference": 58,
+          "Logistic": 54,
+          "RBF SVM": 59,
+          "Boosted trees": 59,
+          "Rule then boosting": 60,
+          "Logistic without OFF": 38
+        },
+        "100/40": {
+          "Target only": 68,
+          "ON/OFF rule": 43,
+          "Target minus reference": 67,
+          "Logistic": 68,
+          "RBF SVM": 69,
+          "Boosted trees": 68,
+          "Rule then boosting": 68,
+          "Logistic without OFF": 61
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 11,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 30,
+          "Target minus reference": 26,
+          "Logistic": 24,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 8
+        },
+        "292/20": {
+          "Target only": 7,
+          "ON/OFF rule": 43,
+          "Target minus reference": 53,
+          "Logistic": 48,
+          "RBF SVM": 55,
+          "Boosted trees": 58,
+          "Rule then boosting": 60,
+          "Logistic without OFF": 18
+        },
+        "292/40": {
+          "Target only": 36,
+          "ON/OFF rule": 43,
+          "Target minus reference": 64,
+          "Logistic": 64,
+          "RBF SVM": 66,
+          "Boosted trees": 63,
+          "Rule then boosting": 64,
+          "Logistic without OFF": 39
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 3,
+          "Logistic": 4,
+          "RBF SVM": 13,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 14,
+          "RBF SVM": 26,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 3
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 43,
+          "Target minus reference": 37,
+          "Logistic": 33,
+          "RBF SVM": 45,
+          "Boosted trees": 55,
+          "Rule then boosting": 53,
+          "Logistic without OFF": 8
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 43,
+          "Target minus reference": 61,
+          "Logistic": 54,
+          "RBF SVM": 61,
+          "Boosted trees": 62,
+          "Rule then boosting": 63,
+          "Logistic without OFF": 10
+        }
+      },
+      "matched_length": 45,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 56,
+        "Target minus reference": 39,
+        "Logistic": 42,
+        "RBF SVM": 50,
+        "Boosted trees": 57,
+        "Rule then boosting": 57,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 12,
+      "cells": {
+        "100/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 11,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 3,
+          "ON/OFF rule": 30,
+          "Target minus reference": 26,
+          "Logistic": 26,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 12
+        },
+        "100/20": {
+          "Target only": 24,
+          "ON/OFF rule": 47,
+          "Target minus reference": 53,
+          "Logistic": 52,
+          "RBF SVM": 60,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 29
+        },
+        "100/40": {
+          "Target only": 61,
+          "ON/OFF rule": 47,
+          "Target minus reference": 74,
+          "Logistic": 72,
+          "RBF SVM": 74,
+          "Boosted trees": 73,
+          "Rule then boosting": 73,
+          "Logistic without OFF": 56
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 10,
+          "Logistic": 10,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 30,
+          "Target minus reference": 25,
+          "Logistic": 23,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 6
+        },
+        "292/20": {
+          "Target only": 2,
+          "ON/OFF rule": 47,
+          "Target minus reference": 49,
+          "Logistic": 48,
+          "RBF SVM": 58,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 13
+        },
+        "292/40": {
+          "Target only": 27,
+          "ON/OFF rule": 47,
+          "Target minus reference": 65,
+          "Logistic": 67,
+          "RBF SVM": 71,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 34
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 15,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 14,
+          "RBF SVM": 29,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 47,
+          "Target minus reference": 38,
+          "Logistic": 34,
+          "RBF SVM": 51,
+          "Boosted trees": 54,
+          "Rule then boosting": 54,
+          "Logistic without OFF": 6
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 47,
+          "Target minus reference": 60,
+          "Logistic": 60,
+          "RBF SVM": 68,
+          "Boosted trees": 67,
+          "Rule then boosting": 67,
+          "Logistic without OFF": 12
+        }
+      },
+      "matched_length": 48,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 56,
+        "Target minus reference": 39,
+        "Logistic": 41,
+        "RBF SVM": 58,
+        "Boosted trees": 58,
+        "Rule then boosting": 57,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 13,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 10
+        },
+        "100/10": {
+          "Target only": 12,
+          "ON/OFF rule": 30,
+          "Target minus reference": 29,
+          "Logistic": 29,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 18
+        },
+        "100/20": {
+          "Target only": 33,
+          "ON/OFF rule": 40,
+          "Target minus reference": 57,
+          "Logistic": 54,
+          "RBF SVM": 59,
+          "Boosted trees": 57,
+          "Rule then boosting": 56,
+          "Logistic without OFF": 33
+        },
+        "100/40": {
+          "Target only": 67,
+          "ON/OFF rule": 40,
+          "Target minus reference": 72,
+          "Logistic": 70,
+          "RBF SVM": 74,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 57
+        },
+        "292/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 5
+        },
+        "292/10": {
+          "Target only": 3,
+          "ON/OFF rule": 30,
+          "Target minus reference": 26,
+          "Logistic": 23,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 8,
+          "ON/OFF rule": 40,
+          "Target minus reference": 54,
+          "Logistic": 47,
+          "RBF SVM": 53,
+          "Boosted trees": 56,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 17
+        },
+        "292/40": {
+          "Target only": 32,
+          "ON/OFF rule": 40,
+          "Target minus reference": 65,
+          "Logistic": 63,
+          "RBF SVM": 68,
+          "Boosted trees": 67,
+          "Rule then boosting": 67,
+          "Logistic without OFF": 33
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 4,
+          "Logistic": 2,
+          "RBF SVM": 14,
+          "Boosted trees": 14,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 9,
+          "RBF SVM": 25,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 2
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 40,
+          "Target minus reference": 38,
+          "Logistic": 28,
+          "RBF SVM": 45,
+          "Boosted trees": 53,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 8
+        },
+        "1024/40": {
+          "Target only": 2,
+          "ON/OFF rule": 40,
+          "Target minus reference": 56,
+          "Logistic": 50,
+          "RBF SVM": 63,
+          "Boosted trees": 64,
+          "Rule then boosting": 63,
+          "Logistic without OFF": 10
+        }
+      },
+      "matched_length": 41,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 39,
+        "Logistic": 36,
+        "RBF SVM": 59,
+        "Boosted trees": 58,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 14,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 15,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 8
+        },
+        "100/10": {
+          "Target only": 8,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 29,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 17
+        },
+        "100/20": {
+          "Target only": 29,
+          "ON/OFF rule": 46,
+          "Target minus reference": 58,
+          "Logistic": 56,
+          "RBF SVM": 59,
+          "Boosted trees": 58,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 36
+        },
+        "100/40": {
+          "Target only": 70,
+          "ON/OFF rule": 46,
+          "Target minus reference": 73,
+          "Logistic": 76,
+          "RBF SVM": 79,
+          "Boosted trees": 78,
+          "Rule then boosting": 78,
+          "Logistic without OFF": 63
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 11,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 3
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 29,
+          "Target minus reference": 26,
+          "Logistic": 24,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 4,
+          "ON/OFF rule": 46,
+          "Target minus reference": 50,
+          "Logistic": 48,
+          "RBF SVM": 55,
+          "Boosted trees": 57,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 21
+        },
+        "292/40": {
+          "Target only": 29,
+          "ON/OFF rule": 46,
+          "Target minus reference": 67,
+          "Logistic": 72,
+          "RBF SVM": 73,
+          "Boosted trees": 71,
+          "Rule then boosting": 71,
+          "Logistic without OFF": 38
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 4,
+          "Logistic": 3,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 17,
+          "Logistic": 13,
+          "RBF SVM": 28,
+          "Boosted trees": 30,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 5
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 46,
+          "Target minus reference": 37,
+          "Logistic": 31,
+          "RBF SVM": 48,
+          "Boosted trees": 56,
+          "Rule then boosting": 53,
+          "Logistic without OFF": 9
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 46,
+          "Target minus reference": 61,
+          "Logistic": 60,
+          "RBF SVM": 69,
+          "Boosted trees": 67,
+          "Rule then boosting": 67,
+          "Logistic without OFF": 18
+        }
+      },
+      "matched_length": 49,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 59,
+        "Target minus reference": 39,
+        "Logistic": 38,
+        "RBF SVM": 52,
+        "Boosted trees": 57,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 19
+      }
+    },
+    {
+      "seed_offset": 15,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 8,
+          "ON/OFF rule": 29,
+          "Target minus reference": 30,
+          "Logistic": 28,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 20
+        },
+        "100/20": {
+          "Target only": 30,
+          "ON/OFF rule": 36,
+          "Target minus reference": 55,
+          "Logistic": 56,
+          "RBF SVM": 59,
+          "Boosted trees": 57,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 36
+        },
+        "100/40": {
+          "Target only": 67,
+          "ON/OFF rule": 36,
+          "Target minus reference": 67,
+          "Logistic": 70,
+          "RBF SVM": 73,
+          "Boosted trees": 71,
+          "Rule then boosting": 71,
+          "Logistic without OFF": 61
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 12,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 3
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 29,
+          "Target minus reference": 24,
+          "Logistic": 23,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 7
+        },
+        "292/20": {
+          "Target only": 5,
+          "ON/OFF rule": 36,
+          "Target minus reference": 50,
+          "Logistic": 44,
+          "RBF SVM": 56,
+          "Boosted trees": 54,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 14
+        },
+        "292/40": {
+          "Target only": 24,
+          "ON/OFF rule": 36,
+          "Target minus reference": 64,
+          "Logistic": 66,
+          "RBF SVM": 70,
+          "Boosted trees": 68,
+          "Rule then boosting": 68,
+          "Logistic without OFF": 34
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 5,
+          "RBF SVM": 15,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 27,
+          "Target minus reference": 16,
+          "Logistic": 12,
+          "RBF SVM": 27,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 1,
+          "ON/OFF rule": 36,
+          "Target minus reference": 36,
+          "Logistic": 28,
+          "RBF SVM": 49,
+          "Boosted trees": 50,
+          "Rule then boosting": 51,
+          "Logistic without OFF": 6
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 36,
+          "Target minus reference": 55,
+          "Logistic": 50,
+          "RBF SVM": 64,
+          "Boosted trees": 63,
+          "Rule then boosting": 64,
+          "Logistic without OFF": 9
+        }
+      },
+      "matched_length": 38,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 53,
+        "Target minus reference": 37,
+        "Logistic": 40,
+        "RBF SVM": 54,
+        "Boosted trees": 56,
+        "Rule then boosting": 56,
+        "Logistic without OFF": 26
+      }
+    },
+    {
+      "seed_offset": 16,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 13,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 6
+        },
+        "100/10": {
+          "Target only": 8,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 28,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 17
+        },
+        "100/20": {
+          "Target only": 27,
+          "ON/OFF rule": 46,
+          "Target minus reference": 52,
+          "Logistic": 51,
+          "RBF SVM": 57,
+          "Boosted trees": 56,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 34
+        },
+        "100/40": {
+          "Target only": 65,
+          "ON/OFF rule": 46,
+          "Target minus reference": 69,
+          "Logistic": 68,
+          "RBF SVM": 70,
+          "Boosted trees": 70,
+          "Rule then boosting": 70,
+          "Logistic without OFF": 61
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 14,
+          "Target minus reference": 10,
+          "Logistic": 10,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 4
+        },
+        "292/10": {
+          "Target only": 0,
+          "ON/OFF rule": 29,
+          "Target minus reference": 25,
+          "Logistic": 23,
+          "RBF SVM": 30,
+          "Boosted trees": 29,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 5,
+          "ON/OFF rule": 46,
+          "Target minus reference": 48,
+          "Logistic": 43,
+          "RBF SVM": 54,
+          "Boosted trees": 54,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 21
+        },
+        "292/40": {
+          "Target only": 28,
+          "ON/OFF rule": 46,
+          "Target minus reference": 60,
+          "Logistic": 65,
+          "RBF SVM": 67,
+          "Boosted trees": 65,
+          "Rule then boosting": 65,
+          "Logistic without OFF": 36
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 3,
+          "Logistic": 2,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 10,
+          "RBF SVM": 30,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 46,
+          "Target minus reference": 38,
+          "Logistic": 32,
+          "RBF SVM": 51,
+          "Boosted trees": 50,
+          "Rule then boosting": 50,
+          "Logistic without OFF": 8
+        },
+        "1024/40": {
+          "Target only": 2,
+          "ON/OFF rule": 46,
+          "Target minus reference": 53,
+          "Logistic": 52,
+          "RBF SVM": 61,
+          "Boosted trees": 60,
+          "Rule then boosting": 60,
+          "Logistic without OFF": 20
+        }
+      },
+      "matched_length": 47,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 55,
+        "Target minus reference": 38,
+        "Logistic": 40,
+        "RBF SVM": 53,
+        "Boosted trees": 54,
+        "Rule then boosting": 56,
+        "Logistic without OFF": 20
+      }
+    },
+    {
+      "seed_offset": 17,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 12
+        },
+        "100/10": {
+          "Target only": 15,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 29,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 23
+        },
+        "100/20": {
+          "Target only": 35,
+          "ON/OFF rule": 43,
+          "Target minus reference": 55,
+          "Logistic": 57,
+          "RBF SVM": 57,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 40
+        },
+        "100/40": {
+          "Target only": 70,
+          "ON/OFF rule": 43,
+          "Target minus reference": 72,
+          "Logistic": 77,
+          "RBF SVM": 79,
+          "Boosted trees": 79,
+          "Rule then boosting": 79,
+          "Logistic without OFF": 68
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 15,
+          "Logistic": 14,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 8
+        },
+        "292/10": {
+          "Target only": 3,
+          "ON/OFF rule": 30,
+          "Target minus reference": 30,
+          "Logistic": 26,
+          "RBF SVM": 27,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 19
+        },
+        "292/20": {
+          "Target only": 11,
+          "ON/OFF rule": 43,
+          "Target minus reference": 55,
+          "Logistic": 49,
+          "RBF SVM": 52,
+          "Boosted trees": 56,
+          "Rule then boosting": 57,
+          "Logistic without OFF": 31
+        },
+        "292/40": {
+          "Target only": 36,
+          "ON/OFF rule": 43,
+          "Target minus reference": 63,
+          "Logistic": 68,
+          "RBF SVM": 75,
+          "Boosted trees": 75,
+          "Rule then boosting": 75,
+          "Logistic without OFF": 43
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 4,
+          "RBF SVM": 15,
+          "Boosted trees": 14,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 1
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 16,
+          "RBF SVM": 26,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 8
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 43,
+          "Target minus reference": 38,
+          "Logistic": 32,
+          "RBF SVM": 45,
+          "Boosted trees": 52,
+          "Rule then boosting": 51,
+          "Logistic without OFF": 15
+        },
+        "1024/40": {
+          "Target only": 3,
+          "ON/OFF rule": 43,
+          "Target minus reference": 57,
+          "Logistic": 54,
+          "RBF SVM": 64,
+          "Boosted trees": 67,
+          "Rule then boosting": 66,
+          "Logistic without OFF": 27
+        }
+      },
+      "matched_length": 45,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 39,
+        "Logistic": 44,
+        "RBF SVM": 57,
+        "Boosted trees": 57,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 32
+      }
+    },
+    {
+      "seed_offset": 18,
+      "cells": {
+        "100/5": {
+          "Target only": 3,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 12,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 10,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 26,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 14
+        },
+        "100/20": {
+          "Target only": 28,
+          "ON/OFF rule": 44,
+          "Target minus reference": 53,
+          "Logistic": 54,
+          "RBF SVM": 57,
+          "Boosted trees": 55,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 34
+        },
+        "100/40": {
+          "Target only": 67,
+          "ON/OFF rule": 44,
+          "Target minus reference": 66,
+          "Logistic": 70,
+          "RBF SVM": 73,
+          "Boosted trees": 71,
+          "Rule then boosting": 71,
+          "Logistic without OFF": 59
+        },
+        "292/5": {
+          "Target only": 0,
+          "ON/OFF rule": 15,
+          "Target minus reference": 11,
+          "Logistic": 10,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 2
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 30,
+          "Target minus reference": 26,
+          "Logistic": 24,
+          "RBF SVM": 29,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 7
+        },
+        "292/20": {
+          "Target only": 6,
+          "ON/OFF rule": 44,
+          "Target minus reference": 52,
+          "Logistic": 48,
+          "RBF SVM": 53,
+          "Boosted trees": 55,
+          "Rule then boosting": 55,
+          "Logistic without OFF": 11
+        },
+        "292/40": {
+          "Target only": 26,
+          "ON/OFF rule": 44,
+          "Target minus reference": 58,
+          "Logistic": 64,
+          "RBF SVM": 67,
+          "Boosted trees": 66,
+          "Rule then boosting": 66,
+          "Logistic without OFF": 35
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 4,
+          "Logistic": 0,
+          "RBF SVM": 14,
+          "Boosted trees": 13,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 7,
+          "RBF SVM": 28,
+          "Boosted trees": 28,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 4
+        },
+        "1024/20": {
+          "Target only": 0,
+          "ON/OFF rule": 44,
+          "Target minus reference": 38,
+          "Logistic": 29,
+          "RBF SVM": 43,
+          "Boosted trees": 52,
+          "Rule then boosting": 50,
+          "Logistic without OFF": 6
+        },
+        "1024/40": {
+          "Target only": 0,
+          "ON/OFF rule": 44,
+          "Target minus reference": 58,
+          "Logistic": 51,
+          "RBF SVM": 61,
+          "Boosted trees": 61,
+          "Rule then boosting": 61,
+          "Logistic without OFF": 7
+        }
+      },
+      "matched_length": 46,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 58,
+        "Target minus reference": 39,
+        "Logistic": 35,
+        "RBF SVM": 57,
+        "Boosted trees": 56,
+        "Rule then boosting": 58,
+        "Logistic without OFF": 22
+      }
+    },
+    {
+      "seed_offset": 19,
+      "cells": {
+        "100/5": {
+          "Target only": 1,
+          "ON/OFF rule": 15,
+          "Target minus reference": 13,
+          "Logistic": 13,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 15,
+          "Logistic without OFF": 7
+        },
+        "100/10": {
+          "Target only": 9,
+          "ON/OFF rule": 30,
+          "Target minus reference": 28,
+          "Logistic": 27,
+          "RBF SVM": 30,
+          "Boosted trees": 30,
+          "Rule then boosting": 30,
+          "Logistic without OFF": 15
+        },
+        "100/20": {
+          "Target only": 33,
+          "ON/OFF rule": 44,
+          "Target minus reference": 56,
+          "Logistic": 54,
+          "RBF SVM": 59,
+          "Boosted trees": 59,
+          "Rule then boosting": 59,
+          "Logistic without OFF": 33
+        },
+        "100/40": {
+          "Target only": 69,
+          "ON/OFF rule": 44,
+          "Target minus reference": 70,
+          "Logistic": 72,
+          "RBF SVM": 75,
+          "Boosted trees": 74,
+          "Rule then boosting": 74,
+          "Logistic without OFF": 63
+        },
+        "292/5": {
+          "Target only": 1,
+          "ON/OFF rule": 14,
+          "Target minus reference": 10,
+          "Logistic": 11,
+          "RBF SVM": 15,
+          "Boosted trees": 15,
+          "Rule then boosting": 14,
+          "Logistic without OFF": 5
+        },
+        "292/10": {
+          "Target only": 1,
+          "ON/OFF rule": 29,
+          "Target minus reference": 25,
+          "Logistic": 22,
+          "RBF SVM": 30,
+          "Boosted trees": 29,
+          "Rule then boosting": 29,
+          "Logistic without OFF": 10
+        },
+        "292/20": {
+          "Target only": 6,
+          "ON/OFF rule": 44,
+          "Target minus reference": 51,
+          "Logistic": 46,
+          "RBF SVM": 55,
+          "Boosted trees": 58,
+          "Rule then boosting": 58,
+          "Logistic without OFF": 16
+        },
+        "292/40": {
+          "Target only": 29,
+          "ON/OFF rule": 44,
+          "Target minus reference": 64,
+          "Logistic": 66,
+          "RBF SVM": 71,
+          "Boosted trees": 69,
+          "Rule then boosting": 69,
+          "Logistic without OFF": 28
+        },
+        "1024/5": {
+          "Target only": 0,
+          "ON/OFF rule": 13,
+          "Target minus reference": 3,
+          "Logistic": 3,
+          "RBF SVM": 14,
+          "Boosted trees": 15,
+          "Rule then boosting": 13,
+          "Logistic without OFF": 0
+        },
+        "1024/10": {
+          "Target only": 0,
+          "ON/OFF rule": 28,
+          "Target minus reference": 16,
+          "Logistic": 9,
+          "RBF SVM": 27,
+          "Boosted trees": 29,
+          "Rule then boosting": 28,
+          "Logistic without OFF": 5
+        },
+        "1024/20": {
+          "Target only": 1,
+          "ON/OFF rule": 44,
+          "Target minus reference": 38,
+          "Logistic": 25,
+          "RBF SVM": 49,
+          "Boosted trees": 52,
+          "Rule then boosting": 52,
+          "Logistic without OFF": 10
+        },
+        "1024/40": {
+          "Target only": 1,
+          "ON/OFF rule": 44,
+          "Target minus reference": 58,
+          "Logistic": 51,
+          "RBF SVM": 63,
+          "Boosted trees": 62,
+          "Rule then boosting": 63,
+          "Logistic without OFF": 12
+        }
+      },
+      "matched_length": 43,
+      "fine_recovery": {
+        "Target only": 0,
+        "ON/OFF rule": 59,
+        "Target minus reference": 38,
+        "Logistic": 37,
+        "RBF SVM": 57,
+        "Boosted trees": 58,
+        "Rule then boosting": 59,
+        "Logistic without OFF": 15
+      }
+    }
+  ],
+  "leakage": [
+    {
+      "exposed": 18,
+      "matched": 12,
+      "eligible_before": 7,
+      "eligible_after": 2
+    },
+    {
+      "exposed": 18,
+      "matched": 14,
+      "eligible_before": 8,
+      "eligible_after": 1
+    },
+    {
+      "exposed": 18,
+      "matched": 14,
+      "eligible_before": 6,
+      "eligible_after": 1
+    }
+  ],
+  "quiet_by_target_band": [
+    [
+      [
+        9,
+        9
+      ],
+      [
+        2214,
+        2349
+      ]
+    ],
+    [
+      [
+        34,
+        35
+      ],
+      [
+        84,
+        294
+      ]
+    ],
+    [
+      [
+        33,
+        35
+      ],
+      [
+        7,
+        350
+      ]
+    ]
+  ]
+}

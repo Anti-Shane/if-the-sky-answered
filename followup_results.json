@@ -1,0 +1,179 @@
+{
+  "grid": [
+    {
+      "day": "parkes-2025-07-31",
+      "coarse": 25,
+      "fine": 26,
+      "weak_coarse": 3,
+      "weak_fine": 5,
+      "gained": 2,
+      "lost": 1
+    },
+    {
+      "day": "parkes-2025-09-12",
+      "coarse": 27,
+      "fine": 30,
+      "weak_coarse": 6,
+      "weak_fine": 8,
+      "gained": 3,
+      "lost": 0
+    },
+    {
+      "day": "parkes-2025-10-05",
+      "coarse": 27,
+      "fine": 30,
+      "weak_coarse": 7,
+      "weak_fine": 8,
+      "gained": 4,
+      "lost": 1
+    }
+  ],
+  "pairwise": [
+    {
+      "day": "parkes-2025-07-31",
+      "pointwise": 12,
+      "pairwise": 12
+    },
+    {
+      "day": "parkes-2025-09-12",
+      "pointwise": 11,
+      "pairwise": 12
+    },
+    {
+      "day": "parkes-2025-10-05",
+      "pointwise": 7,
+      "pairwise": 11
+    }
+  ],
+  "end_to_end_grid": [
+    {
+      "day": "parkes-2025-07-31",
+      "ON/OFF rule": {
+        "coarse": {
+          "reviewed": 19,
+          "recovered": 16,
+          "by_strength": [
+            1,
+            4,
+            11
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 19,
+          "by_strength": [
+            2,
+            7,
+            10
+          ]
+        }
+      },
+      "Boosted trees": {
+        "coarse": {
+          "reviewed": 20,
+          "recovered": 17,
+          "by_strength": [
+            0,
+            7,
+            10
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 19,
+          "by_strength": [
+            0,
+            8,
+            11
+          ]
+        }
+      }
+    },
+    {
+      "day": "parkes-2025-09-12",
+      "ON/OFF rule": {
+        "coarse": {
+          "reviewed": 17,
+          "recovered": 17,
+          "by_strength": [
+            0,
+            6,
+            11
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 20,
+          "by_strength": [
+            0,
+            8,
+            12
+          ]
+        }
+      },
+      "Boosted trees": {
+        "coarse": {
+          "reviewed": 20,
+          "recovered": 18,
+          "by_strength": [
+            0,
+            7,
+            11
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 20,
+          "by_strength": [
+            1,
+            9,
+            10
+          ]
+        }
+      }
+    },
+    {
+      "day": "parkes-2025-10-05",
+      "ON/OFF rule": {
+        "coarse": {
+          "reviewed": 17,
+          "recovered": 15,
+          "by_strength": [
+            0,
+            6,
+            9
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 20,
+          "by_strength": [
+            0,
+            11,
+            9
+          ]
+        }
+      },
+      "Boosted trees": {
+        "coarse": {
+          "reviewed": 20,
+          "recovered": 18,
+          "by_strength": [
+            0,
+            7,
+            11
+          ]
+        },
+        "fine": {
+          "reviewed": 20,
+          "recovered": 19,
+          "by_strength": [
+            0,
+            10,
+            9
+          ]
+        }
+      }
+    }
+  ]
+}
