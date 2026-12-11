@@ -42,6 +42,8 @@ PY
 
 The [Breakthrough Listen archive](https://bldata.berkeley.edu/ATLAS/) supplies the observations. The fetcher retrieves bounded frequency and time slices and stores about 100 MB per Parkes date. HDF5 chunks, network speed and compute affect replay time. On macOS, if the Python runtime needs the system CA file, use `export SSL_CERT_FILE=/etc/ssl/cert.pem` when that file exists.
 
+If the archive times out, rerun `python fetch_spectra.py --data data`. Completed dates are kept. To retry a single date, add `--epoch YYYY-MM-DD`.
+
 To regenerate the table and figures from the recorded results and downloaded spectra, run `python render_results.py --spectra data`.
 
 ## What the outputs measure
